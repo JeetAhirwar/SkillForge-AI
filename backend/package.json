@@ -8,7 +8,9 @@
     "dev": "nodemon src/server.js",
     "start": "node src/server.js",
     "seed": "node src/seed/seed.js",
-    "seed:csit802": "node src/scripts/seedCSIT802.js"
+    "seed:csit802": "node src/scripts/seedCSIT802.js",
+    "seed:course": "node src/scripts/seedCourseQuestions.js",
+    "seed:csit803": "node src/scripts/seedCourseQuestions.js --courseCode=CSIT803"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",

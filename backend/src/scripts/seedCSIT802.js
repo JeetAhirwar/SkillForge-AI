@@ -14,7 +14,7 @@ const SUBJECT = "Cloud Computing";
 const TOP_LEVEL_CATEGORY = "Cyber Security";
 const COURSE_TITLE = "Cloud Infrastructure and Services";
 const SUBJECT_AREA = "Cloud Computing";
-const BANK_DIR = path.resolve(process.cwd(), "..", "question-bank", "cloud-computing", "csit802");
+const BANK_DIR = path.resolve(process.cwd(), "..", "question-bank", "cyber-security", "csit802");
 const SKIPPED_FILES = new Set(["csit802-master.json", "topic-index.json", "cybersecurity.json"]);
 
 const moduleMap = {

@@ -1,12 +1,22 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
-import { Database, GraduationCap, Home, LogOut, ShieldCheck, UserCircle } from "lucide-react";
+import { Award, Bookmark, Bot, BriefcaseBusiness, Building2, ClipboardList, Database, GraduationCap, Home, LogOut, Medal, Settings, ShieldCheck, SquarePen, UserCircle } from "lucide-react";
 import { useAuthStore } from "../store/authStore";
+import NotificationBell from "../components/NotificationBell";
 
 const nav = [
   { to: "/dashboard", label: "Dashboard", icon: Home },
   { to: "/quiz-bank", label: "Quiz Bank", icon: GraduationCap },
+  { to: "/leaderboard", label: "Leaderboard", icon: Medal },
+  { to: "/bookmarks", label: "Bookmarks", icon: Bookmark, roles: ["student"] },
+  { to: "/certificates", label: "Certificates", icon: Award, roles: ["student"] },
+  { to: "/assigned-quizzes", label: "Assigned", icon: ClipboardList, roles: ["student"] },
+  { to: "/interview-practice", label: "Interview", icon: BriefcaseBusiness, roles: ["student"] },
+  { to: "/teacher/dashboard", label: "Teacher", icon: SquarePen, roles: ["teacher", "admin"] },
+  { to: "/admin/dashboard", label: "Admin", icon: Settings, roles: ["admin"] },
+  { to: "/institute/dashboard", label: "Institute", icon: Building2, roles: ["institute", "admin", "teacher"] },
+  { to: "/ai-generator", label: "AI Generator", icon: Bot, roles: ["teacher", "admin", "institute"] },
   { to: "/question-bank", label: "Questions", icon: Database, roles: ["teacher", "admin"] },
-  { to: "/revision", label: "Revision", icon: ShieldCheck },
+  { to: "/revision", label: "Revision", icon: ShieldCheck, roles: ["student"] },
   { to: "/profile", label: "Profile", icon: UserCircle }
 ];
 
@@ -46,18 +56,21 @@ export default function AppLayout() {
             <p className="font-semibold text-ink">{user?.name}</p>
             <p className="text-xs uppercase tracking-wide text-slate-500">{user?.role}</p>
           </div>
-          <button
-            className="focus-ring inline-flex items-center gap-2 rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-700"
-            onClick={() => {
-              logout();
-              navigate("/login");
-            }}
-          >
-            <LogOut className="h-4 w-4" />
-            Logout
-          </button>
+          <div className="flex items-center gap-2">
+            <NotificationBell />
+            <button
+              className="focus-ring inline-flex items-center gap-2 rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-700"
+              onClick={() => {
+                logout();
+                navigate("/login");
+              }}
+            >
+              <LogOut className="h-4 w-4" />
+              Logout
+            </button>
+          </div>
         </header>
-        <nav className="grid grid-cols-5 gap-1 border-b border-slate-200 bg-white px-2 py-2 lg:hidden">
+        <nav className="grid grid-cols-3 gap-1 border-b border-slate-200 bg-white px-2 py-2 sm:grid-cols-5 lg:hidden">
           {visible.map(({ to, label, icon: Icon }) => (
             <NavLink
               key={to}

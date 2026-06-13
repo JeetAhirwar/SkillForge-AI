@@ -18,6 +18,7 @@ const userSchema = new mongoose.Schema(
     isActive: { type: Boolean, default: true },
     xp: { type: Number, default: 0 },
     streak: { type: Number, default: 0 },
+    longestStreak: { type: Number, default: 0 },
     lastPracticeDate: Date,
     projectCompletion: { type: Number, default: 0 }
   },

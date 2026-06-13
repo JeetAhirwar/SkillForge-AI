@@ -6,12 +6,25 @@ import { api } from "../api/client";
 export default function QuizReview() {
   const { attemptId } = useParams();
   const [attempt, setAttempt] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
 
   useEffect(() => {
-    api.get(`/attempts/${attemptId}/review`).then((res) => setAttempt(res.data.attempt)).catch(() => setAttempt(null));
+    setLoading(true);
+    setError("");
+    api
+      .get(`/attempts/${attemptId}/review`)
+      .then((res) => setAttempt(res.data.attempt))
+      .catch((err) => {
+        setAttempt(null);
+        setError(err.response?.data?.message || "Review could not be loaded.");
+      })
+      .finally(() => setLoading(false));
   }, [attemptId]);
 
-  if (!attempt) return <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-soft">Loading review...</div>;
+  if (loading) return <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-soft">Loading review...</div>;
+  if (error) return <div className="rounded-lg border border-rose-200 bg-white p-5 text-rose-700 shadow-soft">{error}</div>;
+  if (!attempt) return <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-soft">Review not found.</div>;
 
   return (
     <div className="space-y-5">

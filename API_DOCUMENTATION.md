@@ -60,7 +60,7 @@ Query filters: `category`, `difficulty`, `subject`
 
 ### GET `/quizzes/:id`
 
-Returns quiz with questions and explanations.
+Returns quiz with questions. For students, `correctOption` and `explanation` are hidden before submission. Unpublished quizzes return `403` for students.
 
 ### POST `/quizzes`
 
@@ -84,11 +84,46 @@ Body:
 
 Creates an attempt, schedules wrong answers for revision, updates XP/streak, and creates certificate placeholder if eligible.
 
+### POST `/attempts`
+
+Role: `student`
+
+Alternate attempt endpoint used by the frontend.
+
+```json
+{
+  "quizId": "QUIZ_ID",
+  "answers": [
+    { "question": "QUESTION_ID", "selectedOption": 1 }
+  ]
+}
+```
+
+### GET `/attempts/:id/review`
+
+Role: `student`
+
+Returns the submitted attempt with correct answers, explanations, and case-study text for review.
+
+## Catalog
+
+### GET `/subjects`
+
+Returns top-level Quiz Bank subject cards. CSIT802 is intentionally shown under Cyber Security.
+
+### GET `/subjects/:subjectSlug/courses`
+
+Returns course cards for a subject, including CSIT802, CSIT803, and CSIT804 under Cyber Security.
+
+### GET `/courses/:courseCode/modules`
+
+Returns module-wise playable quiz cards for a course such as CSIT802.
+
 ## Question Bank
 
 ### GET `/question-bank`
 
-Protected.
+Protected. Students receive question text/options only; teacher/admin users can see correct answers and explanations.
 
 Query filters: `search`, `subject`, `topic`, `difficulty`, `tags`, `page`, `limit`
 
@@ -229,11 +264,71 @@ Role: `admin`, `institute`
 
 Role: `institute`
 
+## Analytics / Progress / Readiness
+
+### GET `/analytics/dashboard`
+
+Role: `student`
+
+Returns overview metrics and chart data.
+
+### GET `/progress`
+
+Role: `student`
+
+Returns subject and course/module progress.
+
+### GET `/readiness`
+
+Role: `student`
+
+Returns placement readiness score, weighted breakdown, course-wise readiness, and recommendations.
+
+## Bookmarks / Interview / Certificates / Notifications / Gamification
+
+### GET `/bookmarks`
+### POST `/bookmarks`
+### DELETE `/bookmarks/:id`
+
+Role: `student`
+
+Manage saved student questions.
+
+### GET `/interview`
+### POST `/interview/:id/practice`
+### POST `/interview/:id/bookmark`
+
+Role: `student`
+
+Interview practice questions and progress tracking.
+
+### GET `/certificates`
+### POST `/certificates/generate`
+### GET `/certificates/:id`
+### GET `/certificates/verify/:certificateId`
+
+Student certificate listing/generation and public verification.
+
+### GET `/notifications`
+### POST `/notifications`
+### PATCH `/notifications/:id/read`
+### PATCH `/notifications/read-all`
+### GET `/activity`
+
+Notification inbox and activity timeline.
+
+### GET `/gamification/profile`
+### GET `/gamification/leaderboard`
+### POST `/gamification/award-xp`
+### GET `/gamification/badges`
+
+XP, badges, ranks, and leaderboard data.
+
 ## AI Placeholder
 
 ### POST `/ai/generate-mcqs`
 
-Role: `teacher`, `admin`
+Role: `teacher`, `admin`, `institute`
 
 Body:
 
@@ -244,3 +339,11 @@ Body:
 ```
 
 Returns mock generated MCQs. Replace controller logic with OpenAI integration when ready.
+
+### POST `/ai/generate-from-text`
+### POST `/ai/generate-from-pdf`
+### POST `/ai/save-generated-questions`
+
+Role: `teacher`, `admin`, `institute`
+
+Mock AI generation, review/save flow, and duplicate-aware question bank insertion.

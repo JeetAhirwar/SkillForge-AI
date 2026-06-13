@@ -3,7 +3,7 @@ import Revision from "../models/Revision.js";
 import Quiz from "../models/Quiz.js";
 import User from "../models/User.js";
 import { asyncHandler } from "../utils/asyncHandler.js";
-import { calculatePlacementReadiness } from "../services/scoringService.js";
+import { getPlacementReadiness } from "../services/readinessService.js";
 
 export const studentDashboard = asyncHandler(async (req, res) => {
   const attempts = await Attempt.find({ student: req.user._id }).populate("quiz", "title subject difficulty");
@@ -25,13 +25,7 @@ export const studentDashboard = asyncHandler(async (req, res) => {
   const completedSlots = revisions.flatMap((r) => r.schedule).filter((s) => s.completed).length;
   const totalSlots = revisions.flatMap((r) => r.schedule).length || 1;
   const revisionCompletion = Math.round((completedSlots / totalSlots) * 100);
-  const placementScore = calculatePlacementReadiness({
-    averageAccuracy: avg,
-    revisionCompletion,
-    interviewPractice: attempts.length * 8,
-    streak: req.user.streak,
-    projectCompletion: req.user.projectCompletion
-  });
+  const readiness = await getPlacementReadiness(req.user._id);
 
   res.json({
     stats: {
@@ -40,7 +34,7 @@ export const studentDashboard = asyncHandler(async (req, res) => {
       weakSubjects,
       dailyStreak: req.user.streak,
       xp: req.user.xp,
-      jobReadinessScore: placementScore,
+      jobReadinessScore: readiness.overallScore,
       revisionCompletion
     },
     todayRevision: dueToday,

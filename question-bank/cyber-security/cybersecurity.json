@@ -1,0 +1,40 @@
+[
+  {
+    "id": "CYBERSECURITY-000001",
+    "subject": "Cyber Security",
+    "topic": "CIA Triad",
+    "difficulty": "Beginner",
+    "question": "What does the C in CIA triad mean?",
+    "options": [
+      "Control",
+      "Confidentiality",
+      "Cache",
+      "Credential"
+    ],
+    "correctAnswer": "Confidentiality",
+    "explanation": "CIA means Confidentiality, Integrity, and Availability.",
+    "tags": [
+      "CIA Triad",
+      "Cyber Security"
+    ]
+  },
+  {
+    "id": "CYBERSECURITY-000002",
+    "subject": "Cyber Security",
+    "topic": "Phishing",
+    "difficulty": "Beginner",
+    "question": "Which attack commonly tricks users through fake messages?",
+    "options": [
+      "SQL Injection",
+      "Phishing",
+      "Brute force",
+      "Port scan"
+    ],
+    "correctAnswer": "Phishing",
+    "explanation": "Phishing uses deceptive communication to steal information.",
+    "tags": [
+      "Phishing",
+      "Cyber Security"
+    ]
+  }
+]

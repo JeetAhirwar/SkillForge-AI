@@ -86,18 +86,38 @@ const fileBankPayload = (question) => ({
 const readJsonArray = async (filePath) => {
   try {
     const parsed = JSON.parse(await fs.readFile(filePath, "utf8"));
-    return Array.isArray(parsed) ? parsed : parsed.questions || [];
+    const records = Array.isArray(parsed) ? parsed : parsed.questions || [];
+    return records.filter((item) => item && typeof item === "object");
   } catch (error) {
     if (error.code === "ENOENT") return [];
     throw error;
   }
 };
 
+const readCourseFileQuestions = async (courseDirectory, courseSlug) => {
+  const topicIndexPath = path.join(courseDirectory, "topic-index.json");
+  try {
+    const topicIndex = JSON.parse(await fs.readFile(topicIndexPath, "utf8"));
+    if (Array.isArray(topicIndex.modules) && topicIndex.modules.length) {
+      const records = [];
+      for (const module of topicIndex.modules) {
+        if (!module.file) continue;
+        records.push(...(await readJsonArray(path.join(courseDirectory, module.file))));
+      }
+      return records;
+    }
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+  }
+
+  return readJsonArray(path.join(courseDirectory, `${courseSlug}-master.json`));
+};
+
 const matchesText = (value, query) =>
   !query || String(value || "").toLowerCase().includes(String(query).toLowerCase());
 
 export const listFileBankQuestions = async (query = {}) => {
-  const cyberSecurityRoot = path.join(repositoryRoot, "cloud-computing");
+  const cyberSecurityRoot = path.join(repositoryRoot, "cyber-security");
   let courseDirs = [];
   try {
     courseDirs = await fs.readdir(cyberSecurityRoot, { withFileTypes: true });
@@ -110,8 +130,8 @@ export const listFileBankQuestions = async (query = {}) => {
   for (const entry of courseDirs.filter((item) => item.isDirectory())) {
     const courseCode = entry.name.toUpperCase();
     if (query.courseCode && courseCode !== String(query.courseCode).toUpperCase()) continue;
-    const masterFile = path.join(cyberSecurityRoot, entry.name, `${entry.name}-master.json`);
-    records.push(...(await readJsonArray(masterFile)).map(fileBankPayload));
+    const courseDirectory = path.join(cyberSecurityRoot, entry.name);
+    records.push(...(await readCourseFileQuestions(courseDirectory, entry.name)).map(fileBankPayload));
   }
 
   return records.filter((question) => {

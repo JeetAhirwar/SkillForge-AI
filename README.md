@@ -1,143 +1,285 @@
 # SkillForge AI
 
-SkillForge AI by GhostCode Dynamics is a MERN learning, quiz practice, smart revision, interview preparation, and placement-readiness platform for students, teachers, colleges, and training institutes.
+**SkillForge AI by GhostCode Dynamics**  
+**Build Skills. Crack Interviews. Get Hired.**
 
-Tagline: Build Skills. Crack Interviews. Get Hired.
+SkillForge AI is a MERN-based learning, quiz practice, smart revision, interview preparation, placement readiness, and institute assessment platform for students, teachers, admins, and colleges/training institutes.
 
-## Stack
+## Screenshots
 
-- Frontend: React, Vite, Tailwind CSS, React Router, Axios, Zustand, Recharts
-- Backend: Node.js, Express, MongoDB, Mongoose, JWT, bcrypt, RBAC
-- Future-ready placeholders: AI MCQ generation, certificates, payments, real-time quiz battles
+Add screenshots here before publishing:
 
-## Run Locally
+- Student dashboard
+- Quiz Bank subject/course/module flow
+- CSIT802 quiz attempt
+- Result review and revision page
+- Teacher dashboard
+- Admin dashboard
+- Institute dashboard
 
-1. Install MongoDB locally or use MongoDB Atlas.
-2. Copy environment files:
+## Features
+
+- JWT authentication with student, teacher, admin, and institute roles
+- Protected frontend routes and backend role-based access control
+- Student dashboard with analytics, progress, readiness score, activity timeline, XP, and streaks
+- Quiz Bank navigation: Subject -> Course -> Module Quiz
+- CSIT802 under Cyber Security, with Cloud Computing as its subject/module area
+- Timer-based quiz attempt flow
+- Backend score calculation
+- Correct answers hidden before submission
+- Result review with answers and explanations
+- Case-study quiz support with linked scenario text
+- Smart revision engine for wrong answers
+- Bookmarks and bookmarked-question practice
+- Wrong-question practice
+- Interview practice module
+- Placement readiness score
+- Teacher dashboard and quiz/question management
+- Admin dashboard and user/quiz/question oversight
+- Institute dashboard, batches, assignments, and batch analytics
+- AI quiz generator placeholder with mock generation
+- Certificate eligibility, generation, and verification placeholder
+- Notifications and activity timeline
+- Leaderboard, XP, badges, and gamification
+- CSIT802 JSON question-bank import script
+
+## Tech Stack
+
+Frontend:
+
+- React.js with Vite
+- Tailwind CSS
+- React Router
+- Axios
+- Zustand
+- Recharts
+- Lucide React
+
+Backend:
+
+- Node.js
+- Express.js
+- MongoDB with Mongoose
+- JWT authentication
+- bcrypt password hashing
+- Express Validator
+- Helmet, CORS, rate limiting
+
+## Folder Structure
+
+```text
+SkillForge AI/
+  backend/
+    src/
+      config/
+      controllers/
+      middleware/
+      models/
+      routes/
+      scripts/
+      seed/
+      services/
+      utils/
+      app.js
+      server.js
+    .env.example
+    package.json
+
+  frontend/
+    src/
+      api/
+      components/
+      layouts/
+      pages/
+      store/
+      utils/
+      App.jsx
+      main.jsx
+    .env.example
+    package.json
+
+  question-bank/
+    cyber-security/csit802/
+    cyber-security/csit803/
+    aptitude/
+    interview/
+    linux/
+    mern/
+    mysql/
+    networking/
+    python/
+
+  API_DOCUMENTATION.md
+  DEPLOYMENT_GUIDE.md
+  FINAL_PROJECT_REPORT.md
+  FUTURE_ROADMAP.md
+  QUESTION_BANK_WORKFLOW.md
+  TESTING_GUIDE.md
+  README.md
+```
+
+## Installation
+
+```bash
+npm run install:all
+```
+
+Or install each app separately:
+
+```bash
+npm install
+npm install --prefix backend
+npm install --prefix frontend
+```
+
+## Environment Variables
+
+Create backend and frontend env files:
 
 ```bash
 cp backend/.env.example backend/.env
 cp frontend/.env.example frontend/.env
 ```
 
-3. Install dependencies:
+Backend `.env`:
 
-```bash
-npm run install:all
+```env
+PORT=5000
+MONGO_URI=mongodb://127.0.0.1:27017/skillforge_ai
+JWT_SECRET=replace-with-a-long-random-secret
+JWT_EXPIRES_IN=7d
+CLIENT_URL=http://localhost:5173
+NODE_ENV=development
 ```
 
-4. Seed demo data:
+Frontend `.env`:
 
-```bash
-npm run seed
+```env
+VITE_API_URL=http://localhost:5000/api
 ```
 
-5. Start both apps:
+## Run Commands
+
+Start backend and frontend together:
 
 ```bash
 npm run dev
 ```
 
-Frontend: `http://localhost:5173`
-Backend: `http://localhost:5000/api`
+Start backend only:
 
-Demo logins after seeding:
+```bash
+npm run dev --prefix backend
+```
 
-- `student@skillforge.ai` / `password123`
-- `teacher@skillforge.ai` / `password123`
-- `admin@skillforge.ai` / `password123`
-- `institute@skillforge.ai` / `password123`
+Start frontend only:
 
-## Major Flows
+```bash
+npm run dev --prefix frontend
+```
 
-- Auth: Register/login returns a JWT. Axios attaches it as `Bearer <token>`.
-- RBAC: `protect` verifies JWT and `authorize` restricts role-only routes.
-- Quiz attempt: student submits answers, API calculates score, stores an Attempt, adds wrong questions to Revision, awards XP, updates streak, and creates a certificate placeholder if score is 80%+.
-- Revision: wrong questions are scheduled for 1, 3, 7, and 15 days.
-- Dashboard: aggregates attempts, weak subjects, due revisions, XP, streak, and placement readiness score.
-- Teacher/Admin/Institute: UI and route/API structure are in place for management workflows.
-- AI generator: mock endpoint accepts text and returns sample MCQs, ready for OpenAI integration later.
+Build frontend:
 
-## Question Bank Management
+```bash
+npm run build --prefix frontend
+```
 
-The question bank is treated as the platform's core asset. MongoDB is the runtime source of truth for search, filtering, bookmarks, quiz generation, and analytics. The `/question-bank` folder is a clean subject-wise repository/export layer for manually maintained MCQs.
+## Seed Commands
 
-Repository structure:
+Seed demo users, categories, quizzes, and starter data:
+
+```bash
+npm run seed
+```
+
+Import CSIT802 question-bank JSON files as playable module quizzes:
+
+```bash
+npm run seed:csit802
+```
+
+Demo users after seed:
 
 ```text
-question-bank/
-  cyber-security/cybersecurity.json
-  networking/networking.json
-  linux/linux.json
-  python/python.json
-  mysql/mysql.json
-  mern/mern.json
-  aptitude/aptitude.json
-  interview/interview.json
+student@skillforge.ai / password123
+teacher@skillforge.ai / password123
+admin@skillforge.ai / password123
+institute@skillforge.ai / password123
 ```
 
-When new questions are provided during development:
+## User Roles
 
-- Ask for the subject if it is missing.
-- Validate each question.
-- Generate a subject-prefixed ID automatically.
-- Remove duplicates using subject + topic + question text.
-- Preserve topic, difficulty, explanation, and tags.
-- Store/sync the question into the correct subject-wise repository file.
+- Student: attempts quizzes, reviews results, tracks revision, bookmarks questions, practices interviews, earns XP/badges/certificates.
+- Teacher: manages quizzes and questions, reviews class attempts, tracks weak topics.
+- Admin: manages users, approves teachers, oversees quizzes/questions, and monitors platform analytics.
+- Institute: manages batches, teachers, students, assignments, and batch analytics.
 
-Required question format:
+## Core Navigation
 
-```json
-{
-  "subject": "Cyber Security",
-  "topic": "SIEM",
-  "difficulty": "Intermediate",
-  "question": "What is the primary purpose of a SIEM?",
-  "options": ["Option A", "Option B", "Option C", "Option D"],
-  "correctAnswer": "Option B",
-  "explanation": "Detailed explanation",
-  "tags": ["SIEM", "SOC", "Monitoring"]
-}
+```text
+/quiz-bank
+  -> /quiz-bank/subject/cyber-security
+  -> /quiz-bank/course/CSIT802
+  -> /quiz/:quizId/start
+  -> /quiz/:attemptId/review
 ```
 
-Phase 1 question bank features included:
+CSIT802 hierarchy:
 
-- Student: subject/topic/difficulty practice, random practice, bookmarks, wrong-question practice.
-- Teacher/Admin-ready API: add question, bulk JSON import, CSV import API, edit, archive/delete, search/filter, JSON/CSV export.
-- Future AI-ready fields: generated explanations, difficulty, and tags can be added through the existing import pipeline in Phase 3.
-
-Scale approach:
-
-- Indexed MongoDB queries power runtime access for 100 to 100,000+ questions.
-- Subject/topic/difficulty/text indexes are defined on `Question`.
-- Duplicate hashes prevent repeat inserts.
-- JSON files are organized assets, not the only query engine.
-
-## Important Files
-
-- `backend/src/app.js`: Express app wiring, security middleware, routes, errors.
-- `backend/src/models`: Mongoose models for User, Quiz, Question, Attempt, Revision, Category, Batch, Certificate, Badge.
-- `backend/src/controllers/questionBankController.js`: question bank search, CRUD, import/export, random practice, bookmarks.
-- `backend/src/services/questionBankService.js`: validation, duplicate hashing, ID generation, subject-wise repository sync.
-- `backend/src/controllers/quizController.js`: quiz listing, creation, attempt submission, certificate placeholder.
-- `backend/src/services/revisionService.js`: spaced revision scheduling.
-- `backend/src/services/scoringService.js`: placement readiness score calculation.
-- `frontend/src/App.jsx`: protected route map.
-- `frontend/src/layouts/AppLayout.jsx`: sidebar dashboard layout.
-- `frontend/src/pages/Dashboard.jsx`: analytics cards, chart, weak subjects.
-- `frontend/src/pages/QuizAttempt.jsx`: quiz answering, instant result, explanations.
-- `frontend/src/pages/Revision.jsx`: revision list and completion.
+```text
+Cyber Security
+  CSIT802 - Cloud Infrastructure and Services
+    Subject/Area: Cloud Computing
+    Module quizzes:
+      Cloud Computing Fundamentals
+      Cloud Application
+      Cloud Services Management
+      Cloud Security and Migration to Cloud
+      Case Study: Application Development
+      Course Assignment Case Study Based
+```
 
 ## Security Notes
 
 - Passwords are hashed with bcrypt.
-- JWT auth protects private APIs.
-- Role-based access control restricts teacher/admin/institute actions.
-- Input validation is applied to key auth and quiz creation endpoints.
-- Helmet, CORS, rate limiting, centralized error handling, and no password selection by default are configured.
+- JWT protects private API routes.
+- Backend role middleware restricts protected actions.
+- Students cannot access teacher/admin/institute controls.
+- Students cannot fetch unpublished quizzes.
+- Quiz scoring is calculated on the backend.
+- Correct answers and explanations are hidden before quiz submission.
+- Helmet, CORS, rate limiting, validation, and centralized error handling are configured.
 
-## Phase Status
+## Documentation
 
-- Phase 1: Auth, student dashboard, quiz attempt, result analysis, revision list, subject-wise question files.
-- Phase 2: Teacher panel, admin panel, leaderboard, placement score.
-- Phase 3: AI quiz generator placeholder, institute mode, certificate placeholder.
+- [Final Project Report](FINAL_PROJECT_REPORT.md)
+- [API Documentation](API_DOCUMENTATION.md)
+- [Deployment Guide](DEPLOYMENT_GUIDE.md)
+- [Testing Guide](TESTING_GUIDE.md)
+- [Future Roadmap](FUTURE_ROADMAP.md)
+- [Question Bank Workflow](QUESTION_BANK_WORKFLOW.md)
+
+## Contribution Guide
+
+1. Create a feature branch.
+2. Keep changes scoped to the requested module.
+3. Do not modify question text, answer keys, or explanations unless explicitly requested.
+4. Run the frontend build before submitting changes.
+5. Verify backend import with:
+
+```bash
+cd backend
+node -e "import('./src/app.js').then(()=>console.log('backend app import ok'))"
+```
+
+6. Run security audits:
+
+```bash
+npm audit --audit-level=high
+npm audit --audit-level=high --prefix backend
+npm audit --audit-level=high --prefix frontend
+```
+
+## License
+
+Private project by GhostCode Dynamics. Add a license file before public release if required.

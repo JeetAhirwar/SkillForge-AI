@@ -1,0 +1,1875 @@
+[
+  {
+    "id": "CLOUD-COMPUTING-MQCD6RFR-40D577",
+    "subject": "Cloud Computing",
+    "topic": "AI Smoke Test",
+    "difficulty": "Beginner",
+    "question": "Temporary AI smoke test generated question 875149711?",
+    "options": [
+      "Identify the core concept",
+      "Ignore the requirement",
+      "Disable validation",
+      "Store secrets in frontend"
+    ],
+    "correctAnswer": "Identify the core concept",
+    "explanation": "Mock explanation: Identify the core concept is the best answer based on the supplied notes for AI Smoke Test.",
+    "tags": [
+      "AI Smoke Test",
+      "Smoke",
+      "Temporary",
+      "smoke",
+      "notes"
+    ]
+  },
+  {
+    "id": "CSIT802-052",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "A company wants to build a scalable online shopping application with minimum infrastructure management. Which cloud service model is most suitable?",
+    "options": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "DaaS"
+    ],
+    "correctAnswer": "PaaS",
+    "explanation": "PaaS provides development tools, runtime environments, and deployment support, allowing developers to focus on application development instead of infrastructure management.",
+    "tags": [
+      "Case Study - Application Development",
+      "PaaS",
+      "Cloud Application Development"
+    ]
+  },
+  {
+    "id": "CSIT802-053",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "An e-commerce application experiences sudden spikes in user traffic during festive sales. Which cloud feature helps maintain performance?",
+    "options": [
+      "Static Allocation",
+      "Elasticity",
+      "Local Storage",
+      "Manual Scaling"
+    ],
+    "correctAnswer": "Elasticity",
+    "explanation": "Elasticity enables automatic scaling of resources according to demand, ensuring consistent performance during peak traffic.",
+    "tags": [
+      "Case Study - Application Development",
+      "Elasticity",
+      "Traffic Spikes"
+    ]
+  },
+  {
+    "id": "CSIT802-054",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "Which architecture allows different components of an application to communicate through APIs and operate independently?",
+    "options": [
+      "Monolithic Architecture",
+      "Microservices Architecture",
+      "Client-Only Architecture",
+      "Standalone Architecture"
+    ],
+    "correctAnswer": "Microservices Architecture",
+    "explanation": "Microservices divide applications into independent services that communicate through APIs, improving scalability and maintainability.",
+    "tags": [
+      "Case Study - Application Development",
+      "Microservices",
+      "APIs"
+    ]
+  },
+  {
+    "id": "CSIT802-055",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "A development team uses JSON extensively in their cloud application. What is its primary purpose?",
+    "options": [
+      "Operating System Installation",
+      "Data Representation and Exchange",
+      "Hardware Management",
+      "Network Routing"
+    ],
+    "correctAnswer": "Data Representation and Exchange",
+    "explanation": "JSON is a lightweight format used for storing and exchanging structured data between systems.",
+    "tags": [
+      "Case Study - Application Development",
+      "JSON",
+      "Data Exchange"
+    ]
+  },
+  {
+    "id": "CSIT802-056",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "A company wants different software components to interact securely over the internet. Which technology is most commonly used?",
+    "options": [
+      "APIs",
+      "BIOS",
+      "Hypervisor",
+      "Compiler"
+    ],
+    "correctAnswer": "APIs",
+    "explanation": "APIs enable secure communication and data exchange between software applications and cloud services.",
+    "tags": [
+      "Case Study - Application Development",
+      "APIs",
+      "Secure Communication"
+    ]
+  },
+  {
+    "id": "CSIT802-057",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "Which cloud deployment model offers the highest level of control and security for sensitive business applications?",
+    "options": [
+      "Public Cloud",
+      "Community Cloud",
+      "Private Cloud",
+      "Hybrid Website"
+    ],
+    "correctAnswer": "Private Cloud",
+    "explanation": "Private Clouds provide dedicated resources and greater control over security and compliance.",
+    "tags": [
+      "Case Study - Application Development",
+      "Private Cloud",
+      "Security"
+    ]
+  },
+  {
+    "id": "CSIT802-058",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "A software team wants to release updates independently for different application modules. Which architecture should they adopt?",
+    "options": [
+      "Monolithic",
+      "Microservices",
+      "Mainframe",
+      "Batch Processing"
+    ],
+    "correctAnswer": "Microservices",
+    "explanation": "Microservices allow independent deployment and updates without affecting the entire application.",
+    "tags": [
+      "Case Study - Application Development",
+      "Microservices",
+      "Independent Deployment"
+    ]
+  },
+  {
+    "id": "CSIT802-059",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "Which cloud characteristic allows multiple customers to share infrastructure securely?",
+    "options": [
+      "Virtualization",
+      "Multitenancy",
+      "Portability",
+      "Simulation"
+    ],
+    "correctAnswer": "Multitenancy",
+    "explanation": "Multitenancy enables multiple users or organizations to share resources while maintaining isolation and security.",
+    "tags": [
+      "Case Study - Application Development",
+      "Multitenancy",
+      "Shared Infrastructure"
+    ]
+  },
+  {
+    "id": "CSIT802-060",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "An application is moved to the cloud without modifying its code. Which migration strategy is being used?",
+    "options": [
+      "Refactor",
+      "Rebuild",
+      "Rehost (Lift and Shift)",
+      "Replace"
+    ],
+    "correctAnswer": "Rehost (Lift and Shift)",
+    "explanation": "Rehosting involves moving applications to the cloud with minimal or no code changes.",
+    "tags": [
+      "Case Study - Application Development",
+      "Migration Strategies",
+      "Rehost",
+      "Lift and Shift"
+    ]
+  },
+  {
+    "id": "CSIT802-061",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "Which standard is commonly used for web service communication and message exchange?",
+    "options": [
+      "XML",
+      "MP3",
+      "DOCX",
+      "PNG"
+    ],
+    "correctAnswer": "XML",
+    "explanation": "XML is widely used in SOAP-based web services for structured message exchange.",
+    "tags": [
+      "Case Study - Application Development",
+      "XML",
+      "Web Services"
+    ]
+  },
+  {
+    "id": "CSIT802-062",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "A cloud-based application requires lightweight communication between services. Which approach is more suitable?",
+    "options": [
+      "SOAP",
+      "REST",
+      "FTP",
+      "Telnet"
+    ],
+    "correctAnswer": "REST",
+    "explanation": "REST APIs are lightweight, stateless, and efficient for modern cloud applications.",
+    "tags": [
+      "Case Study - Application Development",
+      "REST",
+      "APIs"
+    ]
+  },
+  {
+    "id": "CSIT802-063",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "Which factor is most important when designing cloud-native applications?",
+    "options": [
+      "Scalability",
+      "Printer Support",
+      "Physical Server Size",
+      "Monitor Resolution"
+    ],
+    "correctAnswer": "Scalability",
+    "explanation": "Cloud-native applications should be designed to scale efficiently as demand changes.",
+    "tags": [
+      "Case Study - Application Development",
+      "Cloud-Native Architecture",
+      "Scalability"
+    ]
+  },
+  {
+    "id": "CSIT802-064",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "A startup wants to reduce development time and focus only on coding business logic. Which cloud model is best?",
+    "options": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "Colocation"
+    ],
+    "correctAnswer": "PaaS",
+    "explanation": "PaaS eliminates infrastructure management and provides ready-to-use development environments.",
+    "tags": [
+      "Case Study - Application Development",
+      "PaaS",
+      "Development Time"
+    ]
+  },
+  {
+    "id": "CSIT802-065",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "What is the main benefit of containerization in application development?",
+    "options": [
+      "Larger Hardware Requirements",
+      "Consistent Application Deployment Across Environments",
+      "Increased Manual Configuration",
+      "Reduced Portability"
+    ],
+    "correctAnswer": "Consistent Application Deployment Across Environments",
+    "explanation": "Containers package applications and dependencies together, ensuring consistent execution.",
+    "tags": [
+      "Case Study - Application Development",
+      "Containers",
+      "Containerization"
+    ]
+  },
+  {
+    "id": "CSIT802-066",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "A company's monolithic application struggles during peak traffic. Which cloud-native approach should be recommended?",
+    "options": [
+      "Static Resource Allocation",
+      "Microservices with Containerization",
+      "Local Server Expansion Only",
+      "Disable Load Balancing"
+    ],
+    "correctAnswer": "Microservices with Containerization",
+    "explanation": "Microservices and containers improve scalability, resilience, and deployment flexibility.",
+    "tags": [
+      "Case Study - Application Development",
+      "Microservices",
+      "Containerization",
+      "Cloud-Native Architecture"
+    ]
+  },
+  {
+    "id": "CSIT802-067",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "A cloud application needs to automatically increase resources when user demand grows. Which capability should be implemented?",
+    "options": [
+      "Manual Provisioning",
+      "Auto-Scaling",
+      "Local Backup",
+      "Disk Defragmentation"
+    ],
+    "correctAnswer": "Auto-Scaling",
+    "explanation": "Auto-scaling automatically adjusts computing resources according to workload requirements.",
+    "tags": [
+      "Case Study - Application Development",
+      "Auto-Scaling",
+      "Scalability"
+    ]
+  },
+  {
+    "id": "CSIT802-068",
+    "subject": "Cloud Computing",
+    "topic": "Case Study: Application Development",
+    "difficulty": "Intermediate",
+    "question": "A company wants a highly available application across multiple regions. Which strategy is most appropriate?",
+    "options": [
+      "Single Server Deployment",
+      "Multi-Region Deployment with Load Balancing",
+      "Local Storage Only",
+      "Manual Traffic Routing"
+    ],
+    "correctAnswer": "Multi-Region Deployment with Load Balancing",
+    "explanation": "Deploying applications across multiple regions improves availability, fault tolerance, and performance.",
+    "tags": [
+      "Case Study - Application Development",
+      "Multi-Region Deployment",
+      "Load Balancing",
+      "High Availability"
+    ]
+  },
+  {
+    "id": "CSIT802-018",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following options is correct cloud infrastructure operated for the exclusive use of an organization?",
+    "options": [
+      "Public",
+      "Private",
+      "Community",
+      "All of the above"
+    ],
+    "correctAnswer": "Private",
+    "explanation": "A Private Cloud is dedicated to a single organization and provides greater control, security, and customization.",
+    "tags": [
+      "Cloud Application",
+      "Private Cloud",
+      "Cloud Infrastructure"
+    ]
+  },
+  {
+    "id": "CSIT802-019",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which type of scalability allows adding more machines to handle increased workload?",
+    "options": [
+      "Vertical scalability",
+      "Horizontal scalability",
+      "Functional scalability",
+      "None of the above"
+    ],
+    "correctAnswer": "Horizontal scalability",
+    "explanation": "Horizontal scaling means adding more servers or machines to distribute workload efficiently.",
+    "tags": [
+      "Cloud Application",
+      "Scalability",
+      "Horizontal Scalability"
+    ]
+  },
+  {
+    "id": "CSIT802-020",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "In cloud application development, APIs are used to:",
+    "options": [
+      "Store hardware",
+      "Facilitate communication between software components",
+      "Replace operating systems",
+      "Increase hardware cost"
+    ],
+    "correctAnswer": "Facilitate communication between software components",
+    "explanation": "APIs allow different applications and services to exchange data and functionality.",
+    "tags": [
+      "Cloud Application",
+      "APIs",
+      "Application Development"
+    ]
+  },
+  {
+    "id": "CSIT802-021",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "In cloud application lifecycle, the first step is:",
+    "options": [
+      "Design",
+      "Deployment",
+      "Monitoring",
+      "Migration"
+    ],
+    "correctAnswer": "Design",
+    "explanation": "Application development starts with planning and designing before implementation and deployment.",
+    "tags": [
+      "Cloud Application",
+      "Application Lifecycle",
+      "Design"
+    ]
+  },
+  {
+    "id": "CSIT802-022",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "JSON is mainly used in cloud applications for:",
+    "options": [
+      "Image storage",
+      "Data representation and exchange",
+      "Binary execution",
+      "Encryption"
+    ],
+    "correctAnswer": "Data representation and exchange",
+    "explanation": "JSON is a lightweight format commonly used in APIs and web services for data exchange.",
+    "tags": [
+      "Cloud Application",
+      "JSON",
+      "Data Exchange"
+    ]
+  },
+  {
+    "id": "CSIT802-023",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which of the following was one of the top 5 cloud applications in late 2020?",
+    "options": [
+      "Cloud backup",
+      "Web applications",
+      "Business applications",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "explanation": "Cloud backup, business applications, and web applications were among the most widely adopted cloud services.",
+    "tags": [
+      "Cloud Application",
+      "Cloud Backup",
+      "Web Applications",
+      "Business Applications"
+    ]
+  },
+  {
+    "id": "CSIT802-024",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which of the following benefits is related to creating stored resources together in a system that supports multi-tenant use?",
+    "options": [
+      "On-demand self-service",
+      "Extensive network access",
+      "Resource pooling",
+      "All of the above"
+    ],
+    "correctAnswer": "Resource pooling",
+    "explanation": "Resource pooling allows multiple users to share computing resources efficiently.",
+    "tags": [
+      "Cloud Application",
+      "Resource Pooling",
+      "Multi-tenancy"
+    ]
+  },
+  {
+    "id": "CSIT802-025",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "The process of monitoring application performance in cloud is known as:",
+    "options": [
+      "Application profiling",
+      "Application monitoring",
+      "Application migration",
+      "Application partitioning"
+    ],
+    "correctAnswer": "Application monitoring",
+    "explanation": "Application monitoring helps track performance, availability, and resource usage.",
+    "tags": [
+      "Cloud Application",
+      "Application Monitoring",
+      "Performance"
+    ]
+  },
+  {
+    "id": "CSIT802-026",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which is the primary benefit of microservices architecture in cloud?",
+    "options": [
+      "Tight coupling",
+      "Vendor lock-in",
+      "Independent deployment and scaling",
+      "Reduced security"
+    ],
+    "correctAnswer": "Independent deployment and scaling",
+    "explanation": "Microservices can be developed, deployed, and scaled independently.",
+    "tags": [
+      "Cloud Application",
+      "Microservices",
+      "Independent Scaling"
+    ]
+  },
+  {
+    "id": "CSIT802-027",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which is a standard format for exchanging messages in cloud services?",
+    "options": [
+      "CSV",
+      "XML",
+      "DOCX",
+      "PDF"
+    ],
+    "correctAnswer": "XML",
+    "explanation": "XML is a standard data exchange format commonly used in SOAP-based web services.",
+    "tags": [
+      "Cloud Application",
+      "XML",
+      "Message Exchange"
+    ]
+  },
+  {
+    "id": "CSIT802-028",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which of the following correctly summarizes the difference between SOAP and REST?",
+    "options": [
+      "SOAP is lightweight, REST is heavy",
+      "SOAP uses HTTP, REST cannot",
+      "REST is lightweight and stateless, SOAP is protocol-based and verbose",
+      "Both are identical"
+    ],
+    "correctAnswer": "REST is lightweight and stateless, SOAP is protocol-based and verbose",
+    "explanation": "REST is simple and lightweight, while SOAP is more structured and feature-rich.",
+    "tags": [
+      "Cloud Application",
+      "SOAP",
+      "REST",
+      "APIs"
+    ]
+  },
+  {
+    "id": "CSIT802-029",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which of the following architectural standards is working with the cloud computing industry?",
+    "options": [
+      "Service-oriented architecture",
+      "Web-application frameworks",
+      "Standardized Web services",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "explanation": "Modern cloud applications use SOA, web frameworks, and web services standards.",
+    "tags": [
+      "Cloud Application",
+      "SOA",
+      "Web Services",
+      "Web Frameworks"
+    ]
+  },
+  {
+    "id": "CSIT802-030",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which of these best compares SaaS and PaaS?",
+    "options": [
+      "SaaS provides ready-to-use apps, PaaS provides platform for app development",
+      "SaaS gives infrastructure, PaaS gives storage",
+      "Both provide hardware only",
+      "SaaS is always cheaper than PaaS"
+    ],
+    "correctAnswer": "SaaS provides ready-to-use apps, PaaS provides platform for app development",
+    "explanation": "SaaS delivers complete software, whereas PaaS offers a development platform.",
+    "tags": [
+      "Cloud Application",
+      "SaaS",
+      "PaaS",
+      "Cloud Service Models"
+    ]
+  },
+  {
+    "id": "CSIT802-031",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which statement best interprets “loose coupling” in microservices?",
+    "options": [
+      "Services are interdependent",
+      "Services operate independently and communicate via APIs",
+      "Services are installed on one server",
+      "Services must share the same database"
+    ],
+    "correctAnswer": "Services operate independently and communicate via APIs",
+    "explanation": "Loose coupling improves flexibility, maintainability, and scalability.",
+    "tags": [
+      "Cloud Application",
+      "Microservices",
+      "Loose Coupling",
+      "APIs"
+    ]
+  },
+  {
+    "id": "CSIT802-032",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "A firm faces challenges with monolithic applications during peak loads. Which cloud-native feature can solve this issue?",
+    "options": [
+      "Vertical scaling",
+      "Microservices + containerization",
+      "Hypervisor deployment",
+      "Static resource allocation"
+    ],
+    "correctAnswer": "Microservices + containerization",
+    "explanation": "Breaking applications into microservices allows independent scaling and better resource utilization.",
+    "tags": [
+      "Cloud Application",
+      "Microservices",
+      "Containerization",
+      "Scalability"
+    ]
+  },
+  {
+    "id": "CSIT802-033",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "An organization is choosing between REST and SOAP for developing APIs. Which factors should they analyze?",
+    "options": [
+      "REST is stateless, lightweight; SOAP is stateful, supports advanced security standards",
+      "REST is heavier, SOAP is lighter",
+      "Both are identical in function",
+      "SOAP is always cheaper than REST"
+    ],
+    "correctAnswer": "REST is stateless, lightweight; SOAP is stateful, supports advanced security standards",
+    "explanation": "The choice depends on performance requirements, security needs, and application complexity.",
+    "tags": [
+      "Cloud Application",
+      "REST",
+      "SOAP",
+      "API Design"
+    ]
+  },
+  {
+    "id": "CSIT802-034",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "A company wants to deploy a real-time chat application. Which service model (IaaS, PaaS, SaaS) should they choose and why?",
+    "options": [
+      "SaaS – for ready-to-use app without development effort",
+      "PaaS – for custom development with runtime tools",
+      "IaaS – for complete infrastructure control",
+      "None of the above"
+    ],
+    "correctAnswer": "PaaS – for custom development with runtime tools",
+    "explanation": "PaaS provides development frameworks, runtime environments, and deployment tools ideal for building custom applications such as real-time chat systems.",
+    "tags": [
+      "Cloud Application",
+      "PaaS",
+      "Real-time Applications"
+    ]
+  },
+  {
+    "id": "CSIT802-001",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Identify the layer that provides APIs and tools for application development in cloud computing?",
+    "options": [
+      "SaaS",
+      "IaaS",
+      "PaaS",
+      "DaaS"
+    ],
+    "correctAnswer": "PaaS",
+    "explanation": "PaaS (Platform as a Service) provides developers with APIs, frameworks, runtime environments, and tools required to build, test, and deploy applications.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "PaaS",
+      "Cloud Service Models"
+    ]
+  },
+  {
+    "id": "CSIT802-002",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following statements is not true?",
+    "options": [
+      "The popularization of the Internet actually enabled most cloud computing systems.",
+      "Cloud computing makes the long-held dream of utility as a payment possible with a scalable pay-as-you-use system.",
+      "Soft computing addresses a real paradigm in the way in which the system is deployed.",
+      "All of the above"
+    ],
+    "correctAnswer": "Soft computing addresses a real paradigm in the way in which the system is deployed.",
+    "explanation": "Cloud computing and deployment paradigms are different from soft computing concepts such as fuzzy logic and neural networks.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Cloud Basics",
+      "Soft Computing"
+    ]
+  },
+  {
+    "id": "CSIT802-003",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is not an essential component of virtualization?",
+    "options": [
+      "Hypervisor",
+      "Virtual Machine",
+      "Host OS",
+      "Spreadsheet"
+    ],
+    "correctAnswer": "Spreadsheet",
+    "explanation": "A spreadsheet application has no role in virtualization architecture.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Virtualization",
+      "Hypervisor"
+    ]
+  },
+  {
+    "id": "CSIT802-004",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following cloud concepts is related to sharing and pooling the resources?",
+    "options": [
+      "Polymorphism",
+      "Virtualization",
+      "Abstraction",
+      "None of the above"
+    ],
+    "correctAnswer": "Virtualization",
+    "explanation": "Virtualization enables efficient sharing and pooling of hardware resources among multiple users and virtual machines.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Virtualization",
+      "Resource Pooling"
+    ]
+  },
+  {
+    "id": "CSIT802-005",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which company first introduced Amazon EC2 in 2006?",
+    "options": [
+      "Microsoft",
+      "IBM",
+      "Google",
+      "Amazon"
+    ],
+    "correctAnswer": "Amazon",
+    "explanation": "Amazon launched Amazon EC2 (Elastic Compute Cloud) in 2006, becoming one of the pioneers of cloud computing services.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Amazon EC2",
+      "Cloud History"
+    ]
+  },
+  {
+    "id": "CSIT802-006",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is not a characteristic of cloud computing defined by NIST?",
+    "options": [
+      "On-demand self-service",
+      "Rapid elasticity",
+      "Measured service",
+      "Mandatory single-tenant"
+    ],
+    "correctAnswer": "Mandatory single-tenant",
+    "explanation": "NIST defines cloud computing through characteristics such as on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "NIST Characteristics",
+      "Cloud Basics"
+    ]
+  },
+  {
+    "id": "CSIT802-007",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "In cloud, multi-tenancy refers to:",
+    "options": [
+      "Running multiple VMs on one host",
+      "Sharing resources among multiple users",
+      "Replicating data across zones",
+      "Running same application on multiple devices"
+    ],
+    "correctAnswer": "Sharing resources among multiple users",
+    "explanation": "Multi-tenancy allows multiple customers (tenants) to share the same infrastructure securely.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Multi-tenancy",
+      "Resource Sharing"
+    ]
+  },
+  {
+    "id": "CSIT802-008",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "In cloud computing, the process of abstracting hardware resources into logical units is known as:",
+    "options": [
+      "Aggregation",
+      "Virtualization",
+      "Simulation",
+      "Emulation"
+    ],
+    "correctAnswer": "Virtualization",
+    "explanation": "Virtualization abstracts physical hardware into logical resources such as virtual machines.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Virtualization",
+      "Abstraction"
+    ]
+  },
+  {
+    "id": "CSIT802-009",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is an essential concept related to Cloud?",
+    "options": [
+      "Reliability",
+      "Abstraction",
+      "Productivity",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "explanation": "Cloud computing relies on abstraction, improves reliability, and increases productivity through scalable services.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Reliability",
+      "Abstraction",
+      "Productivity"
+    ]
+  },
+  {
+    "id": "CSIT802-010",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "The ability of cloud to automatically scale resources up or down is called:",
+    "options": [
+      "Virtualization",
+      "Elasticity",
+      "Portability",
+      "Multitenancy"
+    ],
+    "correctAnswer": "Elasticity",
+    "explanation": "Elasticity allows cloud systems to dynamically adjust resources according to workload demands.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Elasticity",
+      "Scalability"
+    ]
+  },
+  {
+    "id": "CSIT802-011",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following is not the correct statement?",
+    "options": [
+      "SaaS may also be described as software deployed on a hosted service.",
+      "The platform can be based on software development languages, frameworks, and constructs.",
+      "SaaS is the cloud-based equivalent of shrink-wrapped software.",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "explanation": "Statements A, B, and C are generally correct descriptions of SaaS and PaaS concepts.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "SaaS",
+      "PaaS",
+      "Cloud Service Models"
+    ]
+  },
+  {
+    "id": "CSIT802-012",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is an advantage of IaaS (Infrastructure as a Service)?",
+    "options": [
+      "Efficient and flexible renting of computer hardware",
+      "Portability and interoperability with legacy applications",
+      "Complete control of computing resources through administrative access to VMs",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "explanation": "IaaS provides flexible hardware usage, VM control, and compatibility with existing applications.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "IaaS",
+      "Cloud Service Models"
+    ]
+  },
+  {
+    "id": "CSIT802-013",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which statement best summarizes the role of a hypervisor?",
+    "options": [
+      "It acts as an application server",
+      "It provides internet connectivity",
+      "It creates and manages virtual machines",
+      "It replaces operating systems"
+    ],
+    "correctAnswer": "It creates and manages virtual machines",
+    "explanation": "A hypervisor is virtualization software responsible for creating and managing VMs.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Hypervisor",
+      "Virtual Machines"
+    ]
+  },
+  {
+    "id": "CSIT802-014",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following is a type of PaaS that usually allows customizing the existing SaaS platform?",
+    "options": [
+      "Stand-alone development environments",
+      "Add-on development facilities",
+      "Open Platform as a Service",
+      "Application delivery-only environments"
+    ],
+    "correctAnswer": "Add-on development facilities",
+    "explanation": "Add-on development facilities enable developers to extend and customize existing SaaS applications.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "PaaS",
+      "SaaS",
+      "Add-on Development"
+    ]
+  },
+  {
+    "id": "CSIT802-015",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "An IT firm experiences irregular peak workloads. Which cloud characteristic helps them manage costs efficiently?",
+    "options": [
+      "Broad network access",
+      "Resource pooling",
+      "Service abstraction",
+      "Elasticity"
+    ],
+    "correctAnswer": "Elasticity",
+    "explanation": "Elasticity allows resources to expand during peak demand and shrink during low demand, reducing costs.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Elasticity",
+      "Cost Optimization"
+    ]
+  },
+  {
+    "id": "CSIT802-016",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "A university is deciding between Private Cloud vs Public Cloud for hosting student portals. Which deployment is more suitable and why?",
+    "options": [
+      "Public Cloud – cost-effective but less secure",
+      "Private Cloud – secure but higher cost",
+      "Either, depending on sensitivity of student data",
+      "None of the above"
+    ],
+    "correctAnswer": "Either, depending on sensitivity of student data",
+    "explanation": "The choice depends on budget, compliance requirements, and the sensitivity of student information.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Public Cloud",
+      "Private Cloud",
+      "Deployment Models"
+    ]
+  },
+  {
+    "id": "CSIT802-017",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "A company is evaluating IaaS vs PaaS for launching a new e-commerce application. Which option is most appropriate and why?",
+    "options": [
+      "IaaS, because it provides complete infrastructure control",
+      "PaaS, because it provides ready-to-use development tools",
+      "IaaS, because it offers SaaS integration",
+      "PaaS, because it eliminates hardware cost only"
+    ],
+    "correctAnswer": "PaaS, because it provides ready-to-use development tools",
+    "explanation": "PaaS accelerates development by providing built-in runtime environments, frameworks, and deployment tools.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "IaaS",
+      "PaaS",
+      "E-commerce"
+    ]
+  },
+  {
+    "id": "CSIT802-069",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is a cloud migration strategy?",
+    "options": [
+      "Rehost (\"Lift and Shift\")",
+      "Rebuild",
+      "Refactor",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "explanation": "Organizations can migrate applications using multiple approaches such as Rehosting, Refactoring, or Rebuilding depending on business requirements.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Cloud Migration",
+      "Rehosting",
+      "Refactoring",
+      "Rebuild"
+    ]
+  },
+  {
+    "id": "CSIT802-070",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "In cloud security, MFA stands for:",
+    "options": [
+      "Multi-Factor Authentication",
+      "Multi-File Access",
+      "Multi-Firewall Agreement",
+      "Multi-Framework Architecture"
+    ],
+    "correctAnswer": "Multi-Factor Authentication",
+    "explanation": "MFA requires users to verify their identity using multiple authentication factors, improving security.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "MFA",
+      "Authentication",
+      "Access Control"
+    ]
+  },
+  {
+    "id": "CSIT802-071",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which type of cloud attack involves overwhelming a service with excessive traffic?",
+    "options": [
+      "Phishing",
+      "SQL Injection",
+      "DDoS",
+      "Sniffing"
+    ],
+    "correctAnswer": "DDoS",
+    "explanation": "Distributed Denial of Service (DDoS) attacks flood servers with traffic, making services unavailable.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "DDoS",
+      "Cloud Attacks"
+    ]
+  },
+  {
+    "id": "CSIT802-072",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which cloud security risk occurs when data from different users share the same physical hardware?",
+    "options": [
+      "Multi-tenancy risk",
+      "Migration risk",
+      "Auto-scaling risk",
+      "Elasticity risk"
+    ],
+    "correctAnswer": "Multi-tenancy risk",
+    "explanation": "In multi-tenant environments, improper isolation can expose data between tenants.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Multi-Tenancy Risks",
+      "Cloud Security"
+    ]
+  },
+  {
+    "id": "CSIT802-073",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "The ___________ system reduces the risk of data loss and speeds up the recovery times when failures occur.",
+    "options": [
+      "Online recovery",
+      "Automated backup",
+      "Software recovery",
+      "Differential backup"
+    ],
+    "correctAnswer": "Automated backup",
+    "explanation": "Automated backups ensure data is regularly protected and can be restored quickly after failures.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Automated Backup",
+      "Data Recovery"
+    ]
+  },
+  {
+    "id": "CSIT802-074",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "In cloud computing, you need to measure the impact of IT performance on the business that, by definition, now includes the performance of the __________.",
+    "options": [
+      "Cloud provider",
+      "Cloud service",
+      "Cloud recovery",
+      "Cloudware"
+    ],
+    "correctAnswer": "Cloud provider",
+    "explanation": "The performance of cloud providers directly affects business operations and service delivery.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Cloud Provider",
+      "IT Performance"
+    ]
+  },
+  {
+    "id": "CSIT802-075",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which cloud security concept ensures only authorized users can access resources?",
+    "options": [
+      "Availability",
+      "Access Control",
+      "Elasticity",
+      "Virtualization"
+    ],
+    "correctAnswer": "Access Control",
+    "explanation": "Access control mechanisms restrict access based on user identity and permissions.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Access Control",
+      "Authorization"
+    ]
+  },
+  {
+    "id": "CSIT802-076",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which AWS service is primarily used for Identity and Access Management?",
+    "options": [
+      "IAM",
+      "EC2",
+      "S3",
+      "CloudFront"
+    ],
+    "correctAnswer": "IAM",
+    "explanation": "AWS IAM manages users, groups, roles, and permissions within AWS environments.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "IAM",
+      "AWS",
+      "Access Management"
+    ]
+  },
+  {
+    "id": "CSIT802-077",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which compliance framework is commonly used for protecting healthcare data in the cloud?",
+    "options": [
+      "GDPR",
+      "HIPAA",
+      "PCI-DSS",
+      "ISO 27001"
+    ],
+    "correctAnswer": "HIPAA",
+    "explanation": "HIPAA establishes security and privacy requirements for healthcare information.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "HIPAA",
+      "Compliance Standards",
+      "Healthcare Data"
+    ]
+  },
+  {
+    "id": "CSIT802-078",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which of these is a cloud security standard?",
+    "options": [
+      "ISO/IEC 27001",
+      "MS Word",
+      "Photoshop",
+      "UML"
+    ],
+    "correctAnswer": "ISO/IEC 27001",
+    "explanation": "ISO/IEC 27001 is an internationally recognized information security management standard.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "ISO 27001",
+      "Cloud Security Standard"
+    ]
+  },
+  {
+    "id": "CSIT802-079",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "This is a software distribution model in which applications are hosted by a vendor or service provider and made available to customers over a network, typically the Internet.",
+    "options": [
+      "Platform as a Service (PaaS)",
+      "Infrastructure as a Service (IaaS)",
+      "Software as a Service (SaaS)",
+      "None of the above"
+    ],
+    "correctAnswer": "Software as a Service (SaaS)",
+    "explanation": "SaaS delivers software applications over the internet without requiring local installation.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "SaaS",
+      "Cloud Service Models"
+    ]
+  },
+  {
+    "id": "CSIT802-080",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which statement best summarizes the shared responsibility model?",
+    "options": [
+      "Cloud provider is responsible for everything",
+      "Cloud provider manages infrastructure, customer manages data and apps",
+      "Customer is responsible for security only",
+      "Both share billing equally"
+    ],
+    "correctAnswer": "Cloud provider manages infrastructure, customer manages data and apps",
+    "explanation": "Cloud providers secure the cloud infrastructure, while customers secure their applications and data.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Shared Responsibility Model",
+      "Cloud Security"
+    ]
+  },
+  {
+    "id": "CSIT802-081",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "What is private cloud?",
+    "options": [
+      "A standard cloud service offered via the Internet",
+      "A cloud architecture maintained within an enterprise data center",
+      "A cloud service inaccessible to anyone but the cultural elite",
+      "None"
+    ],
+    "correctAnswer": "A cloud architecture maintained within an enterprise data center",
+    "explanation": "A private cloud is dedicated to a single organization and typically offers enhanced control and security.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Private Cloud",
+      "Cloud Architecture"
+    ]
+  },
+  {
+    "id": "CSIT802-082",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which option best summarizes why compliance frameworks (HIPAA, GDPR, PCI-DSS) are important in cloud?",
+    "options": [
+      "They reduce hardware costs",
+      "They ensure legal adherence, data protection, and privacy standards",
+      "They eliminate encryption needs",
+      "They replace SLA terms"
+    ],
+    "correctAnswer": "They ensure legal adherence, data protection, and privacy standards",
+    "explanation": "Compliance frameworks help organizations meet legal and regulatory obligations for sensitive data.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "HIPAA",
+      "GDPR",
+      "PCI-DSS",
+      "Compliance Standards"
+    ]
+  },
+  {
+    "id": "CSIT802-083",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "A healthcare provider must comply with HIPAA. Which cloud strategies should they prioritize?",
+    "options": [
+      "Sharing credentials across staff",
+      "Using free cloud services without contracts",
+      "Ignoring compliance frameworks",
+      "Encryption, strict access control, audit logging, secure backups"
+    ],
+    "correctAnswer": "Encryption, strict access control, audit logging, secure backups",
+    "explanation": "Healthcare organizations must protect patient information using multiple layers of security controls.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "HIPAA",
+      "Encryption",
+      "Audit Logging",
+      "Secure Backups"
+    ]
+  },
+  {
+    "id": "CSIT802-084",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "A company using multi-cloud faces security fragmentation. Which approach should they analyze?",
+    "options": [
+      "Centralized IAM, unified monitoring, consistent compliance policies",
+      "Isolated security policies for each provider without coordination",
+      "Avoiding encryption entirely",
+      "Ignoring audits"
+    ],
+    "correctAnswer": "Centralized IAM, unified monitoring, consistent compliance policies",
+    "explanation": "A centralized security strategy helps maintain visibility, governance, and compliance across cloud providers.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Multi-Cloud",
+      "Centralized IAM",
+      "Unified Monitoring",
+      "Compliance Policies"
+    ]
+  },
+  {
+    "id": "CSIT802-085",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following is a false statement?",
+    "options": [
+      "A cloud is defined as the combination of the infrastructure of a data-center with the ability to provide hardware and software.",
+      "High touch applications are best done on-premises.",
+      "The Google App Engine follows IaaS.",
+      "None of the above"
+    ],
+    "correctAnswer": "The Google App Engine follows IaaS.",
+    "explanation": "Google App Engine is a Platform as a Service (PaaS) offering, not an Infrastructure as a Service (IaaS) platform.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Google App Engine",
+      "PaaS",
+      "IaaS"
+    ]
+  },
+  {
+    "id": "CSIT802-035",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which performance metric refers to the time taken to respond to a request?",
+    "options": [
+      "Throughput",
+      "Latency",
+      "Availability",
+      "Reliability"
+    ],
+    "correctAnswer": "Latency",
+    "explanation": "Latency measures the delay between a request and the response received by the user.",
+    "tags": [
+      "Cloud Services Management",
+      "Latency",
+      "Performance Metrics"
+    ]
+  },
+  {
+    "id": "CSIT802-036",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "A cloud provider offering 99.9% uptime is committing to:",
+    "options": [
+      "SLA",
+      "Load balancing",
+      "QoS",
+      "Virtualization"
+    ],
+    "correctAnswer": "SLA",
+    "explanation": "An SLA (Service Level Agreement) defines uptime guarantees and service commitments.",
+    "tags": [
+      "Cloud Services Management",
+      "SLA",
+      "Uptime"
+    ]
+  },
+  {
+    "id": "CSIT802-037",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which of the following refers to the non-functional requirements like disaster recovery, security, reliability, etc.?",
+    "options": [
+      "Service Development",
+      "Plan Development",
+      "Technical Service",
+      "Quality of Service"
+    ],
+    "correctAnswer": "Quality of Service",
+    "explanation": "QoS includes performance, reliability, availability, security, and disaster recovery requirements.",
+    "tags": [
+      "Cloud Services Management",
+      "QoS",
+      "Disaster Recovery",
+      "Reliability"
+    ]
+  },
+  {
+    "id": "CSIT802-038",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which metric in SLA deals with response time, throughput, and downtime penalties?",
+    "options": [
+      "QoS metrics",
+      "Elasticity metrics",
+      "Hypervisor metrics",
+      "None of the above"
+    ],
+    "correctAnswer": "QoS metrics",
+    "explanation": "QoS metrics measure the quality and performance standards promised in an SLA.",
+    "tags": [
+      "Cloud Services Management",
+      "SLA",
+      "QoS Metrics",
+      "Throughput"
+    ]
+  },
+  {
+    "id": "CSIT802-039",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is a key factor in reliability of cloud services?",
+    "options": [
+      "Backup and redundancy",
+      "Virtualization speed",
+      "Programming language used",
+      "Office location"
+    ],
+    "correctAnswer": "Backup and redundancy",
+    "explanation": "Redundant systems and backups ensure service continuity and fault tolerance.",
+    "tags": [
+      "Cloud Services Management",
+      "Reliability",
+      "Backup",
+      "Redundancy"
+    ]
+  },
+  {
+    "id": "CSIT802-040",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "QoS in cloud stands for:",
+    "options": [
+      "Quality of Service",
+      "Quantity of Storage",
+      "Queue of Servers",
+      "Quick Operating System"
+    ],
+    "correctAnswer": "Quality of Service",
+    "explanation": "QoS defines the performance and reliability standards expected from cloud services.",
+    "tags": [
+      "Cloud Services Management",
+      "QoS",
+      "Quality of Service"
+    ]
+  },
+  {
+    "id": "CSIT802-041",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is an economic benefit of cloud computing?",
+    "options": [
+      "High upfront capital cost",
+      "Pay-as-you-go pricing",
+      "Mandatory long-term contracts",
+      "Resource underutilization"
+    ],
+    "correctAnswer": "Pay-as-you-go pricing",
+    "explanation": "Cloud services allow organizations to pay only for the resources they consume.",
+    "tags": [
+      "Cloud Services Management",
+      "Cloud Economics",
+      "Pay-as-you-go"
+    ]
+  },
+  {
+    "id": "CSIT802-042",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following can be considered as the example of the Front-end?",
+    "options": [
+      "Web Browser",
+      "Google Compute Engine",
+      "Cisco Metapod",
+      "Amazon Web Services"
+    ],
+    "correctAnswer": "Web Browser",
+    "explanation": "Users interact with cloud services through front-end interfaces such as web browsers.",
+    "tags": [
+      "Cloud Services Management",
+      "Front-end",
+      "Web Browser"
+    ]
+  },
+  {
+    "id": "CSIT802-043",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "In which of the following, a strategy record or document is created respectively to the events, conditions a user may face while applying cloud computing mode?",
+    "options": [
+      "Cloud Computing Value Proposition",
+      "Cloud Computing Strategy Planning",
+      "Planning Phase",
+      "Business Architecture Development"
+    ],
+    "correctAnswer": "Cloud Computing Strategy Planning",
+    "explanation": "Strategy planning identifies risks, opportunities, and implementation approaches for cloud adoption.",
+    "tags": [
+      "Cloud Services Management",
+      "Strategy Planning",
+      "Cloud Adoption"
+    ]
+  },
+  {
+    "id": "CSIT802-044",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which of these is an example of performance monitoring tool?",
+    "options": [
+      "CloudWatch",
+      "MS Paint",
+      "VLC Media Player",
+      "Notepad"
+    ],
+    "correctAnswer": "CloudWatch",
+    "explanation": "Amazon CloudWatch monitors cloud resources, applications, and performance metrics.",
+    "tags": [
+      "Cloud Services Management",
+      "CloudWatch",
+      "Monitoring Tools"
+    ]
+  },
+  {
+    "id": "CSIT802-045",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which option best summarizes why SLAs are critical in cloud computing?",
+    "options": [
+      "They provide legal protection only",
+      "They define service performance, uptime guarantees, and penalties",
+      "They reduce hardware costs",
+      "They specify software licensing terms"
+    ],
+    "correctAnswer": "They define service performance, uptime guarantees, and penalties",
+    "explanation": "SLAs establish measurable expectations and responsibilities between providers and customers.",
+    "tags": [
+      "Cloud Services Management",
+      "SLA",
+      "Uptime",
+      "Penalties"
+    ]
+  },
+  {
+    "id": "CSIT802-046",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which option correctly summarizes cloud QoS?",
+    "options": [
+      "Refers to availability, performance, and reliability of services offered",
+      "Refers to only security policies",
+      "Refers to cost estimation",
+      "Refers to user interface design"
+    ],
+    "correctAnswer": "Refers to availability, performance, and reliability of services offered",
+    "explanation": "QoS focuses on ensuring high-quality service delivery through performance and reliability metrics.",
+    "tags": [
+      "Cloud Services Management",
+      "QoS",
+      "Availability",
+      "Performance",
+      "Reliability"
+    ]
+  },
+  {
+    "id": "CSIT802-047",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which statement best compares operational vs capital expenditure in cloud economics?",
+    "options": [
+      "CapEx = ongoing, OpEx = one-time",
+      "CapEx = hardware purchase, OpEx = pay-per-use service",
+      "Both are identical",
+      "OpEx = buying data centers"
+    ],
+    "correctAnswer": "CapEx = hardware purchase, OpEx = pay-per-use service",
+    "explanation": "Cloud computing shifts spending from large upfront investments (CapEx) to recurring operational costs (OpEx).",
+    "tags": [
+      "Cloud Services Management",
+      "Cloud Economics",
+      "CapEx",
+      "OpEx"
+    ]
+  },
+  {
+    "id": "CSIT802-048",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is NOT among the building blocks of the best practices every successful cloud-computing platform should follow?",
+    "options": [
+      "World-class security",
+      "Complete disaster recovery",
+      "High availability",
+      "Resource Utilization"
+    ],
+    "correctAnswer": "Resource Utilization",
+    "explanation": "While important, resource utilization is an operational metric, not a foundational cloud best-practice building block.",
+    "tags": [
+      "Cloud Services Management",
+      "Best Practices",
+      "Resource Utilization"
+    ]
+  },
+  {
+    "id": "CSIT802-049",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "A university deploys a student portal in the cloud but experiences slow response times. Which performance metrics should be analyzed?",
+    "options": [
+      "Latency and throughput",
+      "Elasticity only",
+      "Billing cost only",
+      "Storage size only"
+    ],
+    "correctAnswer": "Latency and throughput",
+    "explanation": "Latency and throughput directly affect application responsiveness and user experience.",
+    "tags": [
+      "Cloud Services Management",
+      "Latency",
+      "Throughput",
+      "Performance Metrics"
+    ]
+  },
+  {
+    "id": "CSIT802-050",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "A company spends heavily on owning servers but faces low utilization. How can cloud economics improve this?",
+    "options": [
+      "Switch to pay-as-you-go model to convert CapEx into OpEx",
+      "Buy more servers for redundancy",
+      "Reduce usage to avoid billing",
+      "Keep idle servers for emergencies"
+    ],
+    "correctAnswer": "Switch to pay-as-you-go model to convert CapEx into OpEx",
+    "explanation": "Cloud computing reduces wasted resources and capital investment by charging only for actual usage.",
+    "tags": [
+      "Cloud Services Management",
+      "Cloud Economics",
+      "CapEx",
+      "OpEx",
+      "Pay-as-you-go"
+    ]
+  },
+  {
+    "id": "CSIT802-051",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "A startup observes sudden traffic spikes on its web app. Which combination of cloud features should it analyze to handle demand effectively?",
+    "options": [
+      "Load balancing + Auto-scaling",
+      "Hypervisor + Storage virtualization",
+      "Static allocation + Pay-per-use",
+      "Backup + Licensing"
+    ],
+    "correctAnswer": "Load balancing + Auto-scaling",
+    "explanation": "Load balancing distributes traffic, while auto-scaling automatically adds or removes resources based on demand.",
+    "tags": [
+      "Cloud Services Management",
+      "Load Balancing",
+      "Auto-scaling",
+      "Traffic Spikes"
+    ]
+  },
+  {
+    "id": "CSIT802-086",
+    "subject": "Cloud Computing",
+    "topic": "Course Assignment Case Study Based",
+    "difficulty": "Intermediate",
+    "question": "MediConnect experiences sudden spikes in data traffic during vaccination campaigns. Which cloud feature should they use to handle these surges efficiently?",
+    "options": [
+      "Static provisioning",
+      "Elasticity with auto-scaling",
+      "Disk partitioning",
+      "Manual server upgrades"
+    ],
+    "correctAnswer": "Elasticity with auto-scaling",
+    "explanation": "Elasticity allows cloud resources to automatically scale up or down based on workload demand. Auto-scaling ensures uninterrupted service during sudden traffic spikes.",
+    "tags": [
+      "Course Assignment",
+      "MediConnect",
+      "Auto-Scaling",
+      "Elasticity",
+      "Healthcare Cloud Applications"
+    ]
+  },
+  {
+    "id": "CSIT802-087",
+    "subject": "Cloud Computing",
+    "topic": "Course Assignment Case Study Based",
+    "difficulty": "Intermediate",
+    "question": "If MediConnect skips compliance frameworks like HIPAA and GDPR, what is the most likely impact?",
+    "options": [
+      "Reduced operational costs without risks",
+      "Legal penalties, reputational damage, and loss of patient trust",
+      "Improved patient monitoring accuracy",
+      "Higher cloud availability"
+    ],
+    "correctAnswer": "Legal penalties, reputational damage, and loss of patient trust",
+    "explanation": "HIPAA and GDPR protect sensitive healthcare information. Non-compliance can result in fines, lawsuits, and loss of customer confidence.",
+    "tags": [
+      "Course Assignment",
+      "MediConnect",
+      "HIPAA",
+      "GDPR",
+      "Compliance",
+      "Healthcare Cloud Applications"
+    ]
+  },
+  {
+    "id": "CSIT802-088",
+    "subject": "Cloud Computing",
+    "topic": "Course Assignment Case Study Based",
+    "difficulty": "Intermediate",
+    "question": "Which migration strategy would minimize downtime while shifting MediConnect's application to the cloud?",
+    "options": [
+      "Hybrid or phased migration with backups",
+      "Immediate full migration without testing",
+      "Disabling monitoring during migration",
+      "Rebuilding the app from scratch without pilots"
+    ],
+    "correctAnswer": "Hybrid or phased migration with backups",
+    "explanation": "A phased migration reduces operational risk by gradually moving workloads while maintaining backups and fallback options.",
+    "tags": [
+      "Course Assignment",
+      "MediConnect",
+      "Cloud Migration",
+      "Phased Migration",
+      "Backups"
+    ]
+  },
+  {
+    "id": "CSIT802-089",
+    "subject": "Cloud Computing",
+    "topic": "Course Assignment Case Study Based",
+    "difficulty": "Intermediate",
+    "question": "To comply with HIPAA and GDPR, which practice is most critical for MediConnect's patient data?",
+    "options": [
+      "Encryption at rest and in transit with strong access controls",
+      "Only password protection for dashboards",
+      "Using shared public storage buckets",
+      "Ignoring audit logs to save cost"
+    ],
+    "correctAnswer": "Encryption at rest and in transit with strong access controls",
+    "explanation": "Healthcare data must be protected through encryption, strict authentication, authorization controls, and auditing mechanisms.",
+    "tags": [
+      "Course Assignment",
+      "MediConnect",
+      "Encryption",
+      "Access Control",
+      "Audit Logging",
+      "HIPAA",
+      "GDPR"
+    ]
+  },
+  {
+    "id": "CSIT802-090",
+    "subject": "Cloud Computing",
+    "topic": "Course Assignment Case Study Based",
+    "difficulty": "Intermediate",
+    "question": "If MediConnect relies on a single cloud provider, which risk are they most likely to face?",
+    "options": [
+      "Vendor lock-in, reducing future flexibility",
+      "Auto-scaling issues",
+      "Compliance errors only",
+      "Unlimited portability across providers"
+    ],
+    "correctAnswer": "Vendor lock-in, reducing future flexibility",
+    "explanation": "Vendor lock-in makes it difficult and costly to migrate applications or data to another cloud provider in the future.",
+    "tags": [
+      "Course Assignment",
+      "MediConnect",
+      "Vendor Lock-in",
+      "Multi-Cloud Strategy",
+      "Portability"
+    ]
+  }
+]

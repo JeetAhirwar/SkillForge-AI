@@ -1,0 +1,65 @@
+{
+  "courseCode": "CSIT803",
+  "courseTitle": "Unix/Linux Programming",
+  "topLevelCategory": "Cyber Security",
+  "subjectArea": "Unix/Linux",
+  "modules": [
+    {
+      "file": "processes.json",
+      "title": "CSIT803 - Processes",
+      "topic": "Processes",
+      "module": "Module 1",
+      "moduleName": "Processes",
+      "difficulty": "Intermediate",
+      "durationMinutes": 25,
+      "questionCount": 34,
+      "batches": ["Batch 1", "Batch 2"]
+    },
+    {
+      "file": "unix-linux-commands.json",
+      "title": "CSIT803 - UNIX/LINUX Commands",
+      "topic": "UNIX/LINUX Commands",
+      "module": "Module 3",
+      "moduleName": "UNIX/LINUX Commands",
+      "difficulty": "Intermediate",
+      "durationMinutes": 25,
+      "questionCount": 17,
+      "batches": ["Batch 3"]
+    },
+    {
+      "file": "editor-and-shell-programming.json",
+      "title": "CSIT803 - Editor and Shell Programming",
+      "topic": "Editor and Shell Programming",
+      "module": "Module 4",
+      "moduleName": "Editor and Shell Programming",
+      "difficulty": "Intermediate",
+      "durationMinutes": 25,
+      "questionCount": 17,
+      "batches": ["Batch 4"]
+    },
+    {
+      "file": "efficient-system-administration-with-sed-and-awk.json",
+      "title": "CSIT803 - Efficient System Administration with SED and AWK",
+      "topic": "Efficient System Administration with SED and AWK",
+      "module": "Module 5",
+      "moduleName": "Efficient System Administration with SED and AWK",
+      "difficulty": "Intermediate",
+      "durationMinutes": 25,
+      "questionCount": 17,
+      "batches": ["Batch 5"]
+    },
+    {
+      "file": "course-assignment-case-study-based.json",
+      "title": "CSIT803 - Course Assignment Case Study Based",
+      "topic": "Course Assignment (Case Study Based)",
+      "module": "Module 6",
+      "moduleName": "Course Assignment Case Study Based",
+      "difficulty": "Intermediate",
+      "durationMinutes": 15,
+      "questionCount": 5,
+      "caseStudyCount": 1,
+      "type": "case-study",
+      "batches": ["Batch 6"]
+    }
+  ]
+}
