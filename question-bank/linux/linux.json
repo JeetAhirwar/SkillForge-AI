@@ -1,0 +1,40 @@
+[
+  {
+    "id": "LINUX-000001",
+    "subject": "Linux",
+    "topic": "Files",
+    "difficulty": "Beginner",
+    "question": "Which command lists directory contents?",
+    "options": [
+      "pwd",
+      "ls",
+      "cd",
+      "mkdir"
+    ],
+    "correctAnswer": "ls",
+    "explanation": "The ls command lists files and directories.",
+    "tags": [
+      "Files",
+      "Linux"
+    ]
+  },
+  {
+    "id": "LINUX-000002",
+    "subject": "Linux",
+    "topic": "Permissions",
+    "difficulty": "Beginner",
+    "question": "Which command changes file permissions?",
+    "options": [
+      "chmod",
+      "chown",
+      "grep",
+      "tail"
+    ],
+    "correctAnswer": "chmod",
+    "explanation": "chmod modifies permission bits on files and directories.",
+    "tags": [
+      "Permissions",
+      "Linux"
+    ]
+  }
+]

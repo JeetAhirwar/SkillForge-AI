@@ -1,0 +1,14 @@
+{
+  "name": "skillforge-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SkillForge AI MERN SaaS for skill practice, smart revision, and placement readiness",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend && npm install",
+    "seed": "npm run seed --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}

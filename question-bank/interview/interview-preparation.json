@@ -1,0 +1,40 @@
+[
+  {
+    "id": "INTERVIEW-PREPARATION-000001",
+    "subject": "Interview Preparation",
+    "topic": "HR",
+    "difficulty": "Beginner",
+    "question": "Which response best fits 'Tell me about yourself'?",
+    "options": [
+      "A memorized life story",
+      "A concise role-relevant summary",
+      "Only hobbies",
+      "A salary demand"
+    ],
+    "correctAnswer": "A concise role-relevant summary",
+    "explanation": "A strong answer is concise and relevant to the role.",
+    "tags": [
+      "HR",
+      "Interview Preparation"
+    ]
+  },
+  {
+    "id": "INTERVIEW-PREPARATION-000002",
+    "subject": "Interview Preparation",
+    "topic": "Technical Communication",
+    "difficulty": "Beginner",
+    "question": "What should a technical answer include?",
+    "options": [
+      "Only buzzwords",
+      "Problem, approach, tradeoff",
+      "No examples",
+      "Unrelated theory"
+    ],
+    "correctAnswer": "Problem, approach, tradeoff",
+    "explanation": "Interviewers look for reasoning, approach, and tradeoffs.",
+    "tags": [
+      "Technical Communication",
+      "Interview Preparation"
+    ]
+  }
+]

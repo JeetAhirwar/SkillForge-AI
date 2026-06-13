@@ -1,0 +1,40 @@
+[
+  {
+    "id": "MERN-000002",
+    "subject": "MERN Stack",
+    "topic": "Express",
+    "difficulty": "Intermediate",
+    "question": "Which middleware parses JSON in Express?",
+    "options": [
+      "express.static",
+      "express.json",
+      "helmet",
+      "cors"
+    ],
+    "correctAnswer": "express.json",
+    "explanation": "express.json parses JSON request bodies.",
+    "tags": [
+      "Express",
+      "MERN Stack"
+    ]
+  },
+  {
+    "id": "MERN-000001",
+    "subject": "MERN Stack",
+    "topic": "React",
+    "difficulty": "Intermediate",
+    "question": "Which hook manages local component state?",
+    "options": [
+      "useState",
+      "useRouter",
+      "useModel",
+      "useServer"
+    ],
+    "correctAnswer": "useState",
+    "explanation": "useState stores and updates component state.",
+    "tags": [
+      "React",
+      "MERN Stack"
+    ]
+  }
+]

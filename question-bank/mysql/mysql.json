@@ -1,0 +1,40 @@
+[
+  {
+    "id": "MYSQL-000002",
+    "subject": "SQL/MySQL",
+    "topic": "JOIN",
+    "difficulty": "Beginner",
+    "question": "Which clause combines rows from related tables?",
+    "options": [
+      "JOIN",
+      "SORT",
+      "LIMIT",
+      "WHEREONLY"
+    ],
+    "correctAnswer": "JOIN",
+    "explanation": "JOIN combines rows using related columns.",
+    "tags": [
+      "JOIN",
+      "SQL/MySQL"
+    ]
+  },
+  {
+    "id": "MYSQL-000001",
+    "subject": "SQL/MySQL",
+    "topic": "SELECT",
+    "difficulty": "Beginner",
+    "question": "Which SQL statement reads rows from a table?",
+    "options": [
+      "SELECT",
+      "PUSH",
+      "MAKE",
+      "PRINT"
+    ],
+    "correctAnswer": "SELECT",
+    "explanation": "SELECT retrieves rows from one or more tables.",
+    "tags": [
+      "SELECT",
+      "SQL/MySQL"
+    ]
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "id": "CSIT802-035",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which performance metric refers to the time taken to respond to a request?",
+    "options": [
+      "Throughput",
+      "Latency",
+      "Availability",
+      "Reliability"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Latency",
+    "explanation": "Latency measures the delay between a request and the response received by the user.",
+    "tags": [
+      "Cloud Services Management",
+      "Latency",
+      "Performance Metrics"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-036",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "A cloud provider offering 99.9% uptime is committing to:",
+    "options": [
+      "SLA",
+      "Load balancing",
+      "QoS",
+      "Virtualization"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "SLA",
+    "explanation": "An SLA (Service Level Agreement) defines uptime guarantees and service commitments.",
+    "tags": [
+      "Cloud Services Management",
+      "SLA",
+      "Uptime"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-037",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which of the following refers to the non-functional requirements like disaster recovery, security, reliability, etc.?",
+    "options": [
+      "Service Development",
+      "Plan Development",
+      "Technical Service",
+      "Quality of Service"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "Quality of Service",
+    "explanation": "QoS includes performance, reliability, availability, security, and disaster recovery requirements.",
+    "tags": [
+      "Cloud Services Management",
+      "QoS",
+      "Disaster Recovery",
+      "Reliability"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-038",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which metric in SLA deals with response time, throughput, and downtime penalties?",
+    "options": [
+      "QoS metrics",
+      "Elasticity metrics",
+      "Hypervisor metrics",
+      "None of the above"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "QoS metrics",
+    "explanation": "QoS metrics measure the quality and performance standards promised in an SLA.",
+    "tags": [
+      "Cloud Services Management",
+      "SLA",
+      "QoS Metrics",
+      "Throughput"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-039",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is a key factor in reliability of cloud services?",
+    "options": [
+      "Backup and redundancy",
+      "Virtualization speed",
+      "Programming language used",
+      "Office location"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Backup and redundancy",
+    "explanation": "Redundant systems and backups ensure service continuity and fault tolerance.",
+    "tags": [
+      "Cloud Services Management",
+      "Reliability",
+      "Backup",
+      "Redundancy"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-040",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "QoS in cloud stands for:",
+    "options": [
+      "Quality of Service",
+      "Quantity of Storage",
+      "Queue of Servers",
+      "Quick Operating System"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Quality of Service",
+    "explanation": "QoS defines the performance and reliability standards expected from cloud services.",
+    "tags": [
+      "Cloud Services Management",
+      "QoS",
+      "Quality of Service"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-041",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is an economic benefit of cloud computing?",
+    "options": [
+      "High upfront capital cost",
+      "Pay-as-you-go pricing",
+      "Mandatory long-term contracts",
+      "Resource underutilization"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Pay-as-you-go pricing",
+    "explanation": "Cloud services allow organizations to pay only for the resources they consume.",
+    "tags": [
+      "Cloud Services Management",
+      "Cloud Economics",
+      "Pay-as-you-go"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-042",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following can be considered as the example of the Front-end?",
+    "options": [
+      "Web Browser",
+      "Google Compute Engine",
+      "Cisco Metapod",
+      "Amazon Web Services"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Web Browser",
+    "explanation": "Users interact with cloud services through front-end interfaces such as web browsers.",
+    "tags": [
+      "Cloud Services Management",
+      "Front-end",
+      "Web Browser"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-043",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "In which of the following, a strategy record or document is created respectively to the events, conditions a user may face while applying cloud computing mode?",
+    "options": [
+      "Cloud Computing Value Proposition",
+      "Cloud Computing Strategy Planning",
+      "Planning Phase",
+      "Business Architecture Development"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Cloud Computing Strategy Planning",
+    "explanation": "Strategy planning identifies risks, opportunities, and implementation approaches for cloud adoption.",
+    "tags": [
+      "Cloud Services Management",
+      "Strategy Planning",
+      "Cloud Adoption"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-044",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which of these is an example of performance monitoring tool?",
+    "options": [
+      "CloudWatch",
+      "MS Paint",
+      "VLC Media Player",
+      "Notepad"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "CloudWatch",
+    "explanation": "Amazon CloudWatch monitors cloud resources, applications, and performance metrics.",
+    "tags": [
+      "Cloud Services Management",
+      "CloudWatch",
+      "Monitoring Tools"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-045",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which option best summarizes why SLAs are critical in cloud computing?",
+    "options": [
+      "They provide legal protection only",
+      "They define service performance, uptime guarantees, and penalties",
+      "They reduce hardware costs",
+      "They specify software licensing terms"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "They define service performance, uptime guarantees, and penalties",
+    "explanation": "SLAs establish measurable expectations and responsibilities between providers and customers.",
+    "tags": [
+      "Cloud Services Management",
+      "SLA",
+      "Uptime",
+      "Penalties"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-046",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which option correctly summarizes cloud QoS?",
+    "options": [
+      "Refers to availability, performance, and reliability of services offered",
+      "Refers to only security policies",
+      "Refers to cost estimation",
+      "Refers to user interface design"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Refers to availability, performance, and reliability of services offered",
+    "explanation": "QoS focuses on ensuring high-quality service delivery through performance and reliability metrics.",
+    "tags": [
+      "Cloud Services Management",
+      "QoS",
+      "Availability",
+      "Performance",
+      "Reliability"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-047",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which statement best compares operational vs capital expenditure in cloud economics?",
+    "options": [
+      "CapEx = ongoing, OpEx = one-time",
+      "CapEx = hardware purchase, OpEx = pay-per-use service",
+      "Both are identical",
+      "OpEx = buying data centers"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "CapEx = hardware purchase, OpEx = pay-per-use service",
+    "explanation": "Cloud computing shifts spending from large upfront investments (CapEx) to recurring operational costs (OpEx).",
+    "tags": [
+      "Cloud Services Management",
+      "Cloud Economics",
+      "CapEx",
+      "OpEx"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-048",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is NOT among the building blocks of the best practices every successful cloud-computing platform should follow?",
+    "options": [
+      "World-class security",
+      "Complete disaster recovery",
+      "High availability",
+      "Resource Utilization"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "Resource Utilization",
+    "explanation": "While important, resource utilization is an operational metric, not a foundational cloud best-practice building block.",
+    "tags": [
+      "Cloud Services Management",
+      "Best Practices",
+      "Resource Utilization"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-049",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "A university deploys a student portal in the cloud but experiences slow response times. Which performance metrics should be analyzed?",
+    "options": [
+      "Latency and throughput",
+      "Elasticity only",
+      "Billing cost only",
+      "Storage size only"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Latency and throughput",
+    "explanation": "Latency and throughput directly affect application responsiveness and user experience.",
+    "tags": [
+      "Cloud Services Management",
+      "Latency",
+      "Throughput",
+      "Performance Metrics"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-050",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "A company spends heavily on owning servers but faces low utilization. How can cloud economics improve this?",
+    "options": [
+      "Switch to pay-as-you-go model to convert CapEx into OpEx",
+      "Buy more servers for redundancy",
+      "Reduce usage to avoid billing",
+      "Keep idle servers for emergencies"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Switch to pay-as-you-go model to convert CapEx into OpEx",
+    "explanation": "Cloud computing reduces wasted resources and capital investment by charging only for actual usage.",
+    "tags": [
+      "Cloud Services Management",
+      "Cloud Economics",
+      "CapEx",
+      "OpEx",
+      "Pay-as-you-go"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  },
+  {
+    "id": "CSIT802-051",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 3",
+    "batchNumber": "Batch 3",
+    "topic": "Cloud Services Management",
+    "difficulty": "Intermediate",
+    "question": "A startup observes sudden traffic spikes on its web app. Which combination of cloud features should it analyze to handle demand effectively?",
+    "options": [
+      "Load balancing + Auto-scaling",
+      "Hypervisor + Storage virtualization",
+      "Static allocation + Pay-per-use",
+      "Backup + Licensing"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Load balancing + Auto-scaling",
+    "explanation": "Load balancing distributes traffic, while auto-scaling automatically adds or removes resources based on demand.",
+    "tags": [
+      "Cloud Services Management",
+      "Load Balancing",
+      "Auto-scaling",
+      "Traffic Spikes"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Services Management"
+  }
+]

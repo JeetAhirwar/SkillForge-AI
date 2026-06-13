@@ -1,0 +1,40 @@
+[
+  {
+    "id": "APTITUDE-000001",
+    "subject": "Aptitude",
+    "topic": "Percentages",
+    "difficulty": "Beginner",
+    "question": "What is 20% of 150?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "correctAnswer": "30",
+    "explanation": "20% of 150 is 0.2 x 150 = 30.",
+    "tags": [
+      "Percentages",
+      "Aptitude"
+    ]
+  },
+  {
+    "id": "APTITUDE-000002",
+    "subject": "Aptitude",
+    "topic": "Ratios",
+    "difficulty": "Beginner",
+    "question": "If a:b is 2:3 and b is 15, what is a?",
+    "options": [
+      "5",
+      "10",
+      "12",
+      "18"
+    ],
+    "correctAnswer": "10",
+    "explanation": "Each ratio unit is 5, so a is 2 x 5 = 10.",
+    "tags": [
+      "Ratios",
+      "Aptitude"
+    ]
+  }
+]

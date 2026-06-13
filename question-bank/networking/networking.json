@@ -1,0 +1,40 @@
+[
+  {
+    "id": "NETWORKING-000002",
+    "subject": "Networking",
+    "topic": "IP Addressing",
+    "difficulty": "Beginner",
+    "question": "IPv4 addresses are commonly represented in which format?",
+    "options": [
+      "Hex only",
+      "Dotted decimal",
+      "Binary text only",
+      "Base64"
+    ],
+    "correctAnswer": "Dotted decimal",
+    "explanation": "IPv4 addresses are typically written as dotted-decimal octets.",
+    "tags": [
+      "IP Addressing",
+      "Networking"
+    ]
+  },
+  {
+    "id": "NETWORKING-000001",
+    "subject": "Networking",
+    "topic": "OSI Model",
+    "difficulty": "Beginner",
+    "question": "Which OSI layer handles routing?",
+    "options": [
+      "Application",
+      "Network",
+      "Session",
+      "Physical"
+    ],
+    "correctAnswer": "Network",
+    "explanation": "The network layer handles logical addressing and routing.",
+    "tags": [
+      "OSI Model",
+      "Networking"
+    ]
+  }
+]

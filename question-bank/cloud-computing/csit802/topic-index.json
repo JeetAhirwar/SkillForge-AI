@@ -1,0 +1,175 @@
+{
+  "courseCode": "CSIT802",
+  "subject": "Cloud Computing",
+  "semester": "Semester III",
+  "totalQuestions": 90,
+  "topics": [
+    {
+      "topic": "Cloud Computing Fundamentals",
+      "module": "Module 1",
+      "file": "cloud-computing-fundamentals.json",
+      "questionCount": 17,
+      "batches": [
+        "Batch 1"
+      ],
+      "idRange": {
+        "start": "CSIT802-001",
+        "end": "CSIT802-017"
+      },
+      "tags": [
+        "Cloud Basics",
+        "NIST Characteristics",
+        "Virtualization",
+        "Amazon EC2",
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "Elasticity",
+        "Multi-tenancy",
+        "Hypervisor"
+      ],
+      "moduleName": "Cloud Computing Fundamentals"
+    },
+    {
+      "topic": "Cloud Application",
+      "module": "Module 2",
+      "file": "cloud-application.json",
+      "questionCount": 17,
+      "batches": [
+        "Batch 2"
+      ],
+      "idRange": {
+        "start": "CSIT802-018",
+        "end": "CSIT802-034"
+      },
+      "tags": [
+        "Cloud Applications",
+        "APIs",
+        "JSON",
+        "XML",
+        "SOAP",
+        "REST",
+        "SaaS",
+        "PaaS",
+        "Microservices",
+        "Scalability",
+        "Resource Pooling",
+        "Application Monitoring"
+      ],
+      "moduleName": "Cloud Application"
+    },
+    {
+      "topic": "Cloud Services Management",
+      "module": "Module 3",
+      "file": "cloud-services-management.json",
+      "questionCount": 17,
+      "batches": [
+        "Batch 3"
+      ],
+      "idRange": {
+        "start": "CSIT802-035",
+        "end": "CSIT802-051"
+      },
+      "tags": [
+        "SLA",
+        "QoS",
+        "Latency",
+        "Throughput",
+        "Reliability",
+        "Availability",
+        "Cloud Economics",
+        "CapEx vs OpEx",
+        "Monitoring Tools",
+        "CloudWatch",
+        "Load Balancing",
+        "Auto-Scaling"
+      ],
+      "moduleName": "Cloud Services Management"
+    },
+    {
+      "topic": "Case Study - Application Development",
+      "module": "Module 4",
+      "file": "case-study-application-development.json",
+      "questionCount": 17,
+      "batches": [
+        "Batch 4"
+      ],
+      "idRange": {
+        "start": "CSIT802-052",
+        "end": "CSIT802-068"
+      },
+      "tags": [
+        "Cloud Application Development",
+        "APIs",
+        "JSON",
+        "XML",
+        "REST",
+        "Microservices",
+        "Containers",
+        "Auto-Scaling",
+        "Migration Strategies",
+        "Multi-Region Deployment",
+        "Cloud-Native Architecture"
+      ],
+      "moduleName": "Case Study: Application Development"
+    },
+    {
+      "topic": "Cloud Security and Migration to Cloud",
+      "module": "Module 5",
+      "file": "cloud-security-and-migration-to-cloud.json",
+      "questionCount": 17,
+      "batches": [
+        "Batch 5"
+      ],
+      "idRange": {
+        "start": "CSIT802-069",
+        "end": "CSIT802-085"
+      },
+      "tags": [
+        "Cloud Migration",
+        "Rehosting",
+        "Refactoring",
+        "MFA",
+        "IAM",
+        "DDoS Attacks",
+        "Multi-Tenancy Risks",
+        "Compliance Standards",
+        "HIPAA",
+        "GDPR",
+        "PCI-DSS",
+        "Shared Responsibility Model",
+        "Cloud Security Best Practices"
+      ],
+      "moduleName": "Cloud Security and Migration to Cloud"
+    },
+    {
+      "topic": "Course Assignment (Case Study Based)",
+      "module": "Module 6",
+      "file": "course-assignment-case-study-based.json",
+      "questionCount": 5,
+      "totalMarks": 15,
+      "marksPerQuestion": 3,
+      "batches": [
+        "Batch 6"
+      ],
+      "idRange": {
+        "start": "CSIT802-086",
+        "end": "CSIT802-090"
+      },
+      "tags": [
+        "Cloud Migration",
+        "Auto-Scaling",
+        "HIPAA",
+        "GDPR",
+        "Security Controls",
+        "Vendor Lock-in",
+        "Multi-Cloud Strategy",
+        "Healthcare Cloud Applications"
+      ],
+      "moduleName": "Course Assignment Case Study Based"
+    }
+  ],
+  "topLevelCategory": "Cyber Security",
+  "courseTitle": "Cloud Infrastructure and Services",
+  "subjectArea": "Cloud Computing"
+}

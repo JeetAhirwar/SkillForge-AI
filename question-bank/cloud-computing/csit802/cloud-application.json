@@ -1,0 +1,502 @@
+[
+  {
+    "id": "CSIT802-018",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following options is correct cloud infrastructure operated for the exclusive use of an organization?",
+    "options": [
+      "Public",
+      "Private",
+      "Community",
+      "All of the above"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Private",
+    "explanation": "A Private Cloud is dedicated to a single organization and provides greater control, security, and customization.",
+    "tags": [
+      "Cloud Application",
+      "Private Cloud",
+      "Cloud Infrastructure"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-019",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which type of scalability allows adding more machines to handle increased workload?",
+    "options": [
+      "Vertical scalability",
+      "Horizontal scalability",
+      "Functional scalability",
+      "None of the above"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Horizontal scalability",
+    "explanation": "Horizontal scaling means adding more servers or machines to distribute workload efficiently.",
+    "tags": [
+      "Cloud Application",
+      "Scalability",
+      "Horizontal Scalability"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-020",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "In cloud application development, APIs are used to:",
+    "options": [
+      "Store hardware",
+      "Facilitate communication between software components",
+      "Replace operating systems",
+      "Increase hardware cost"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Facilitate communication between software components",
+    "explanation": "APIs allow different applications and services to exchange data and functionality.",
+    "tags": [
+      "Cloud Application",
+      "APIs",
+      "Application Development"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-021",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "In cloud application lifecycle, the first step is:",
+    "options": [
+      "Design",
+      "Deployment",
+      "Monitoring",
+      "Migration"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Design",
+    "explanation": "Application development starts with planning and designing before implementation and deployment.",
+    "tags": [
+      "Cloud Application",
+      "Application Lifecycle",
+      "Design"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-022",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "JSON is mainly used in cloud applications for:",
+    "options": [
+      "Image storage",
+      "Data representation and exchange",
+      "Binary execution",
+      "Encryption"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Data representation and exchange",
+    "explanation": "JSON is a lightweight format commonly used in APIs and web services for data exchange.",
+    "tags": [
+      "Cloud Application",
+      "JSON",
+      "Data Exchange"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-023",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which of the following was one of the top 5 cloud applications in late 2020?",
+    "options": [
+      "Cloud backup",
+      "Web applications",
+      "Business applications",
+      "All of the above"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "All of the above",
+    "explanation": "Cloud backup, business applications, and web applications were among the most widely adopted cloud services.",
+    "tags": [
+      "Cloud Application",
+      "Cloud Backup",
+      "Web Applications",
+      "Business Applications"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-024",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which of the following benefits is related to creating stored resources together in a system that supports multi-tenant use?",
+    "options": [
+      "On-demand self-service",
+      "Extensive network access",
+      "Resource pooling",
+      "All of the above"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "Resource pooling",
+    "explanation": "Resource pooling allows multiple users to share computing resources efficiently.",
+    "tags": [
+      "Cloud Application",
+      "Resource Pooling",
+      "Multi-tenancy"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-025",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "The process of monitoring application performance in cloud is known as:",
+    "options": [
+      "Application profiling",
+      "Application monitoring",
+      "Application migration",
+      "Application partitioning"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Application monitoring",
+    "explanation": "Application monitoring helps track performance, availability, and resource usage.",
+    "tags": [
+      "Cloud Application",
+      "Application Monitoring",
+      "Performance"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-026",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which is the primary benefit of microservices architecture in cloud?",
+    "options": [
+      "Tight coupling",
+      "Vendor lock-in",
+      "Independent deployment and scaling",
+      "Reduced security"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "Independent deployment and scaling",
+    "explanation": "Microservices can be developed, deployed, and scaled independently.",
+    "tags": [
+      "Cloud Application",
+      "Microservices",
+      "Independent Scaling"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-027",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which is a standard format for exchanging messages in cloud services?",
+    "options": [
+      "CSV",
+      "XML",
+      "DOCX",
+      "PDF"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "XML",
+    "explanation": "XML is a standard data exchange format commonly used in SOAP-based web services.",
+    "tags": [
+      "Cloud Application",
+      "XML",
+      "Message Exchange"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-028",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which of the following correctly summarizes the difference between SOAP and REST?",
+    "options": [
+      "SOAP is lightweight, REST is heavy",
+      "SOAP uses HTTP, REST cannot",
+      "REST is lightweight and stateless, SOAP is protocol-based and verbose",
+      "Both are identical"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "REST is lightweight and stateless, SOAP is protocol-based and verbose",
+    "explanation": "REST is simple and lightweight, while SOAP is more structured and feature-rich.",
+    "tags": [
+      "Cloud Application",
+      "SOAP",
+      "REST",
+      "APIs"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-029",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which of the following architectural standards is working with the cloud computing industry?",
+    "options": [
+      "Service-oriented architecture",
+      "Web-application frameworks",
+      "Standardized Web services",
+      "All of the above"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "All of the above",
+    "explanation": "Modern cloud applications use SOA, web frameworks, and web services standards.",
+    "tags": [
+      "Cloud Application",
+      "SOA",
+      "Web Services",
+      "Web Frameworks"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-030",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which of these best compares SaaS and PaaS?",
+    "options": [
+      "SaaS provides ready-to-use apps, PaaS provides platform for app development",
+      "SaaS gives infrastructure, PaaS gives storage",
+      "Both provide hardware only",
+      "SaaS is always cheaper than PaaS"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "SaaS provides ready-to-use apps, PaaS provides platform for app development",
+    "explanation": "SaaS delivers complete software, whereas PaaS offers a development platform.",
+    "tags": [
+      "Cloud Application",
+      "SaaS",
+      "PaaS",
+      "Cloud Service Models"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-031",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "Which statement best interprets “loose coupling” in microservices?",
+    "options": [
+      "Services are interdependent",
+      "Services operate independently and communicate via APIs",
+      "Services are installed on one server",
+      "Services must share the same database"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Services operate independently and communicate via APIs",
+    "explanation": "Loose coupling improves flexibility, maintainability, and scalability.",
+    "tags": [
+      "Cloud Application",
+      "Microservices",
+      "Loose Coupling",
+      "APIs"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-032",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "A firm faces challenges with monolithic applications during peak loads. Which cloud-native feature can solve this issue?",
+    "options": [
+      "Vertical scaling",
+      "Microservices + containerization",
+      "Hypervisor deployment",
+      "Static resource allocation"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Microservices + containerization",
+    "explanation": "Breaking applications into microservices allows independent scaling and better resource utilization.",
+    "tags": [
+      "Cloud Application",
+      "Microservices",
+      "Containerization",
+      "Scalability"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-033",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "An organization is choosing between REST and SOAP for developing APIs. Which factors should they analyze?",
+    "options": [
+      "REST is stateless, lightweight; SOAP is stateful, supports advanced security standards",
+      "REST is heavier, SOAP is lighter",
+      "Both are identical in function",
+      "SOAP is always cheaper than REST"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "REST is stateless, lightweight; SOAP is stateful, supports advanced security standards",
+    "explanation": "The choice depends on performance requirements, security needs, and application complexity.",
+    "tags": [
+      "Cloud Application",
+      "REST",
+      "SOAP",
+      "API Design"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  },
+  {
+    "id": "CSIT802-034",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 2",
+    "batchNumber": "Batch 2",
+    "topic": "Cloud Application",
+    "difficulty": "Intermediate",
+    "question": "A company wants to deploy a real-time chat application. Which service model (IaaS, PaaS, SaaS) should they choose and why?",
+    "options": [
+      "SaaS – for ready-to-use app without development effort",
+      "PaaS – for custom development with runtime tools",
+      "IaaS – for complete infrastructure control",
+      "None of the above"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "PaaS – for custom development with runtime tools",
+    "explanation": "PaaS provides development frameworks, runtime environments, and deployment tools ideal for building custom applications such as real-time chat systems.",
+    "tags": [
+      "Cloud Application",
+      "PaaS",
+      "Real-time Applications"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Application"
+  }
+]

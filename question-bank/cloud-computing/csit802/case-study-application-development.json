@@ -1,0 +1,515 @@
+[
+  {
+    "id": "CSIT802-052",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "A company wants to build a scalable online shopping application with minimum infrastructure management. Which cloud service model is most suitable?",
+    "options": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "DaaS"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "PaaS",
+    "explanation": "PaaS provides development tools, runtime environments, and deployment support, allowing developers to focus on application development instead of infrastructure management.",
+    "tags": [
+      "Case Study - Application Development",
+      "PaaS",
+      "Cloud Application Development"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-053",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "An e-commerce application experiences sudden spikes in user traffic during festive sales. Which cloud feature helps maintain performance?",
+    "options": [
+      "Static Allocation",
+      "Elasticity",
+      "Local Storage",
+      "Manual Scaling"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Elasticity",
+    "explanation": "Elasticity enables automatic scaling of resources according to demand, ensuring consistent performance during peak traffic.",
+    "tags": [
+      "Case Study - Application Development",
+      "Elasticity",
+      "Traffic Spikes"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-054",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "Which architecture allows different components of an application to communicate through APIs and operate independently?",
+    "options": [
+      "Monolithic Architecture",
+      "Microservices Architecture",
+      "Client-Only Architecture",
+      "Standalone Architecture"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Microservices Architecture",
+    "explanation": "Microservices divide applications into independent services that communicate through APIs, improving scalability and maintainability.",
+    "tags": [
+      "Case Study - Application Development",
+      "Microservices",
+      "APIs"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-055",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "A development team uses JSON extensively in their cloud application. What is its primary purpose?",
+    "options": [
+      "Operating System Installation",
+      "Data Representation and Exchange",
+      "Hardware Management",
+      "Network Routing"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Data Representation and Exchange",
+    "explanation": "JSON is a lightweight format used for storing and exchanging structured data between systems.",
+    "tags": [
+      "Case Study - Application Development",
+      "JSON",
+      "Data Exchange"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-056",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "A company wants different software components to interact securely over the internet. Which technology is most commonly used?",
+    "options": [
+      "APIs",
+      "BIOS",
+      "Hypervisor",
+      "Compiler"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "APIs",
+    "explanation": "APIs enable secure communication and data exchange between software applications and cloud services.",
+    "tags": [
+      "Case Study - Application Development",
+      "APIs",
+      "Secure Communication"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-057",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "Which cloud deployment model offers the highest level of control and security for sensitive business applications?",
+    "options": [
+      "Public Cloud",
+      "Community Cloud",
+      "Private Cloud",
+      "Hybrid Website"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "Private Cloud",
+    "explanation": "Private Clouds provide dedicated resources and greater control over security and compliance.",
+    "tags": [
+      "Case Study - Application Development",
+      "Private Cloud",
+      "Security"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-058",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "A software team wants to release updates independently for different application modules. Which architecture should they adopt?",
+    "options": [
+      "Monolithic",
+      "Microservices",
+      "Mainframe",
+      "Batch Processing"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Microservices",
+    "explanation": "Microservices allow independent deployment and updates without affecting the entire application.",
+    "tags": [
+      "Case Study - Application Development",
+      "Microservices",
+      "Independent Deployment"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-059",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "Which cloud characteristic allows multiple customers to share infrastructure securely?",
+    "options": [
+      "Virtualization",
+      "Multitenancy",
+      "Portability",
+      "Simulation"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Multitenancy",
+    "explanation": "Multitenancy enables multiple users or organizations to share resources while maintaining isolation and security.",
+    "tags": [
+      "Case Study - Application Development",
+      "Multitenancy",
+      "Shared Infrastructure"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-060",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "An application is moved to the cloud without modifying its code. Which migration strategy is being used?",
+    "options": [
+      "Refactor",
+      "Rebuild",
+      "Rehost (Lift and Shift)",
+      "Replace"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "Rehost (Lift and Shift)",
+    "explanation": "Rehosting involves moving applications to the cloud with minimal or no code changes.",
+    "tags": [
+      "Case Study - Application Development",
+      "Migration Strategies",
+      "Rehost",
+      "Lift and Shift"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-061",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "Which standard is commonly used for web service communication and message exchange?",
+    "options": [
+      "XML",
+      "MP3",
+      "DOCX",
+      "PNG"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "XML",
+    "explanation": "XML is widely used in SOAP-based web services for structured message exchange.",
+    "tags": [
+      "Case Study - Application Development",
+      "XML",
+      "Web Services"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-062",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "A cloud-based application requires lightweight communication between services. Which approach is more suitable?",
+    "options": [
+      "SOAP",
+      "REST",
+      "FTP",
+      "Telnet"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "REST",
+    "explanation": "REST APIs are lightweight, stateless, and efficient for modern cloud applications.",
+    "tags": [
+      "Case Study - Application Development",
+      "REST",
+      "APIs"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-063",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "Which factor is most important when designing cloud-native applications?",
+    "options": [
+      "Scalability",
+      "Printer Support",
+      "Physical Server Size",
+      "Monitor Resolution"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Scalability",
+    "explanation": "Cloud-native applications should be designed to scale efficiently as demand changes.",
+    "tags": [
+      "Case Study - Application Development",
+      "Cloud-Native Architecture",
+      "Scalability"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-064",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "A startup wants to reduce development time and focus only on coding business logic. Which cloud model is best?",
+    "options": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "Colocation"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "PaaS",
+    "explanation": "PaaS eliminates infrastructure management and provides ready-to-use development environments.",
+    "tags": [
+      "Case Study - Application Development",
+      "PaaS",
+      "Development Time"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-065",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "What is the main benefit of containerization in application development?",
+    "options": [
+      "Larger Hardware Requirements",
+      "Consistent Application Deployment Across Environments",
+      "Increased Manual Configuration",
+      "Reduced Portability"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Consistent Application Deployment Across Environments",
+    "explanation": "Containers package applications and dependencies together, ensuring consistent execution.",
+    "tags": [
+      "Case Study - Application Development",
+      "Containers",
+      "Containerization"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-066",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "A company's monolithic application struggles during peak traffic. Which cloud-native approach should be recommended?",
+    "options": [
+      "Static Resource Allocation",
+      "Microservices with Containerization",
+      "Local Server Expansion Only",
+      "Disable Load Balancing"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Microservices with Containerization",
+    "explanation": "Microservices and containers improve scalability, resilience, and deployment flexibility.",
+    "tags": [
+      "Case Study - Application Development",
+      "Microservices",
+      "Containerization",
+      "Cloud-Native Architecture"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-067",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "A cloud application needs to automatically increase resources when user demand grows. Which capability should be implemented?",
+    "options": [
+      "Manual Provisioning",
+      "Auto-Scaling",
+      "Local Backup",
+      "Disk Defragmentation"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Auto-Scaling",
+    "explanation": "Auto-scaling automatically adjusts computing resources according to workload requirements.",
+    "tags": [
+      "Case Study - Application Development",
+      "Auto-Scaling",
+      "Scalability"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  },
+  {
+    "id": "CSIT802-068",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 4",
+    "batchNumber": "Batch 4",
+    "topic": "Case Study - Application Development",
+    "difficulty": "Intermediate",
+    "question": "A company wants a highly available application across multiple regions. Which strategy is most appropriate?",
+    "options": [
+      "Single Server Deployment",
+      "Multi-Region Deployment with Load Balancing",
+      "Local Storage Only",
+      "Manual Traffic Routing"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Multi-Region Deployment with Load Balancing",
+    "explanation": "Deploying applications across multiple regions improves availability, fault tolerance, and performance.",
+    "tags": [
+      "Case Study - Application Development",
+      "Multi-Region Deployment",
+      "Load Balancing",
+      "High Availability"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Case Study: Application Development",
+    "type": "case-study"
+  }
+]

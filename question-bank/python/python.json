@@ -1,0 +1,40 @@
+[
+  {
+    "id": "PYTHON-000002",
+    "subject": "Python",
+    "topic": "Functions",
+    "difficulty": "Beginner",
+    "question": "Which keyword defines a function in Python?",
+    "options": [
+      "func",
+      "def",
+      "function",
+      "lambdaOnly"
+    ],
+    "correctAnswer": "def",
+    "explanation": "The def keyword defines named functions.",
+    "tags": [
+      "Functions",
+      "Python"
+    ]
+  },
+  {
+    "id": "PYTHON-000001",
+    "subject": "Python",
+    "topic": "Lists",
+    "difficulty": "Beginner",
+    "question": "Which symbol starts a list literal in Python?",
+    "options": [
+      "{",
+      "[",
+      "(",
+      "<"
+    ],
+    "correctAnswer": "[",
+    "explanation": "Python list literals use square brackets.",
+    "tags": [
+      "Lists",
+      "Python"
+    ]
+  }
+]

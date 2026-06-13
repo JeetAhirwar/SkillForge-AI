@@ -1,0 +1,500 @@
+[
+  {
+    "id": "CSIT802-001",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Identify the layer that provides APIs and tools for application development in cloud computing?",
+    "options": [
+      "SaaS",
+      "IaaS",
+      "PaaS",
+      "DaaS"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "PaaS",
+    "explanation": "PaaS (Platform as a Service) provides developers with APIs, frameworks, runtime environments, and tools required to build, test, and deploy applications.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "PaaS",
+      "Cloud Service Models"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-002",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following statements is not true?",
+    "options": [
+      "The popularization of the Internet actually enabled most cloud computing systems.",
+      "Cloud computing makes the long-held dream of utility as a payment possible with a scalable pay-as-you-use system.",
+      "Soft computing addresses a real paradigm in the way in which the system is deployed.",
+      "All of the above"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "Soft computing addresses a real paradigm in the way in which the system is deployed.",
+    "explanation": "Cloud computing and deployment paradigms are different from soft computing concepts such as fuzzy logic and neural networks.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Cloud Basics",
+      "Soft Computing"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-003",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is not an essential component of virtualization?",
+    "options": [
+      "Hypervisor",
+      "Virtual Machine",
+      "Host OS",
+      "Spreadsheet"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "Spreadsheet",
+    "explanation": "A spreadsheet application has no role in virtualization architecture.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Virtualization",
+      "Hypervisor"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-004",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following cloud concepts is related to sharing and pooling the resources?",
+    "options": [
+      "Polymorphism",
+      "Virtualization",
+      "Abstraction",
+      "None of the above"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Virtualization",
+    "explanation": "Virtualization enables efficient sharing and pooling of hardware resources among multiple users and virtual machines.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Virtualization",
+      "Resource Pooling"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-005",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which company first introduced Amazon EC2 in 2006?",
+    "options": [
+      "Microsoft",
+      "IBM",
+      "Google",
+      "Amazon"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "Amazon",
+    "explanation": "Amazon launched Amazon EC2 (Elastic Compute Cloud) in 2006, becoming one of the pioneers of cloud computing services.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Amazon EC2",
+      "Cloud History"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-006",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is not a characteristic of cloud computing defined by NIST?",
+    "options": [
+      "On-demand self-service",
+      "Rapid elasticity",
+      "Measured service",
+      "Mandatory single-tenant"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "Mandatory single-tenant",
+    "explanation": "NIST defines cloud computing through characteristics such as on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "NIST Characteristics",
+      "Cloud Basics"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-007",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "In cloud, multi-tenancy refers to:",
+    "options": [
+      "Running multiple VMs on one host",
+      "Sharing resources among multiple users",
+      "Replicating data across zones",
+      "Running same application on multiple devices"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Sharing resources among multiple users",
+    "explanation": "Multi-tenancy allows multiple customers (tenants) to share the same infrastructure securely.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Multi-tenancy",
+      "Resource Sharing"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-008",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "In cloud computing, the process of abstracting hardware resources into logical units is known as:",
+    "options": [
+      "Aggregation",
+      "Virtualization",
+      "Simulation",
+      "Emulation"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Virtualization",
+    "explanation": "Virtualization abstracts physical hardware into logical resources such as virtual machines.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Virtualization",
+      "Abstraction"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-009",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is an essential concept related to Cloud?",
+    "options": [
+      "Reliability",
+      "Abstraction",
+      "Productivity",
+      "All of the above"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "All of the above",
+    "explanation": "Cloud computing relies on abstraction, improves reliability, and increases productivity through scalable services.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Reliability",
+      "Abstraction",
+      "Productivity"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-010",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "The ability of cloud to automatically scale resources up or down is called:",
+    "options": [
+      "Virtualization",
+      "Elasticity",
+      "Portability",
+      "Multitenancy"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Elasticity",
+    "explanation": "Elasticity allows cloud systems to dynamically adjust resources according to workload demands.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Elasticity",
+      "Scalability"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-011",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following is not the correct statement?",
+    "options": [
+      "SaaS may also be described as software deployed on a hosted service.",
+      "The platform can be based on software development languages, frameworks, and constructs.",
+      "SaaS is the cloud-based equivalent of shrink-wrapped software.",
+      "All of the above"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "All of the above",
+    "explanation": "Statements A, B, and C are generally correct descriptions of SaaS and PaaS concepts.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "SaaS",
+      "PaaS",
+      "Cloud Service Models"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-012",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is an advantage of IaaS (Infrastructure as a Service)?",
+    "options": [
+      "Efficient and flexible renting of computer hardware",
+      "Portability and interoperability with legacy applications",
+      "Complete control of computing resources through administrative access to VMs",
+      "All of the above"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "All of the above",
+    "explanation": "IaaS provides flexible hardware usage, VM control, and compatibility with existing applications.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "IaaS",
+      "Cloud Service Models"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-013",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which statement best summarizes the role of a hypervisor?",
+    "options": [
+      "It acts as an application server",
+      "It provides internet connectivity",
+      "It creates and manages virtual machines",
+      "It replaces operating systems"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "It creates and manages virtual machines",
+    "explanation": "A hypervisor is virtualization software responsible for creating and managing VMs.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Hypervisor",
+      "Virtual Machines"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-014",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following is a type of PaaS that usually allows customizing the existing SaaS platform?",
+    "options": [
+      "Stand-alone development environments",
+      "Add-on development facilities",
+      "Open Platform as a Service",
+      "Application delivery-only environments"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Add-on development facilities",
+    "explanation": "Add-on development facilities enable developers to extend and customize existing SaaS applications.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "PaaS",
+      "SaaS",
+      "Add-on Development"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-015",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "An IT firm experiences irregular peak workloads. Which cloud characteristic helps them manage costs efficiently?",
+    "options": [
+      "Broad network access",
+      "Resource pooling",
+      "Service abstraction",
+      "Elasticity"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "Elasticity",
+    "explanation": "Elasticity allows resources to expand during peak demand and shrink during low demand, reducing costs.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Elasticity",
+      "Cost Optimization"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-016",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "A university is deciding between Private Cloud vs Public Cloud for hosting student portals. Which deployment is more suitable and why?",
+    "options": [
+      "Public Cloud – cost-effective but less secure",
+      "Private Cloud – secure but higher cost",
+      "Either, depending on sensitivity of student data",
+      "None of the above"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "Either, depending on sensitivity of student data",
+    "explanation": "The choice depends on budget, compliance requirements, and the sensitivity of student information.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "Public Cloud",
+      "Private Cloud",
+      "Deployment Models"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  },
+  {
+    "id": "CSIT802-017",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 1",
+    "batchNumber": "Batch 1",
+    "topic": "Cloud Computing Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "A company is evaluating IaaS vs PaaS for launching a new e-commerce application. Which option is most appropriate and why?",
+    "options": [
+      "IaaS, because it provides complete infrastructure control",
+      "PaaS, because it provides ready-to-use development tools",
+      "IaaS, because it offers SaaS integration",
+      "PaaS, because it eliminates hardware cost only"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "PaaS, because it provides ready-to-use development tools",
+    "explanation": "PaaS accelerates development by providing built-in runtime environments, frameworks, and deployment tools.",
+    "tags": [
+      "Cloud Computing Fundamentals",
+      "IaaS",
+      "PaaS",
+      "E-commerce"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Computing Fundamentals"
+  }
+]

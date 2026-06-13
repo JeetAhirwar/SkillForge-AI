@@ -1,0 +1,507 @@
+[
+  {
+    "id": "CSIT802-069",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is a cloud migration strategy?",
+    "options": [
+      "Rehost (\"Lift and Shift\")",
+      "Rebuild",
+      "Refactor",
+      "All of the above"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "All of the above",
+    "explanation": "Organizations can migrate applications using multiple approaches such as Rehosting, Refactoring, or Rebuilding depending on business requirements.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Cloud Migration",
+      "Rehosting",
+      "Refactoring",
+      "Rebuild"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-070",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "In cloud security, MFA stands for:",
+    "options": [
+      "Multi-Factor Authentication",
+      "Multi-File Access",
+      "Multi-Firewall Agreement",
+      "Multi-Framework Architecture"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Multi-Factor Authentication",
+    "explanation": "MFA requires users to verify their identity using multiple authentication factors, improving security.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "MFA",
+      "Authentication",
+      "Access Control"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-071",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which type of cloud attack involves overwhelming a service with excessive traffic?",
+    "options": [
+      "Phishing",
+      "SQL Injection",
+      "DDoS",
+      "Sniffing"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "DDoS",
+    "explanation": "Distributed Denial of Service (DDoS) attacks flood servers with traffic, making services unavailable.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "DDoS",
+      "Cloud Attacks"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-072",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which cloud security risk occurs when data from different users share the same physical hardware?",
+    "options": [
+      "Multi-tenancy risk",
+      "Migration risk",
+      "Auto-scaling risk",
+      "Elasticity risk"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Multi-tenancy risk",
+    "explanation": "In multi-tenant environments, improper isolation can expose data between tenants.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Multi-Tenancy Risks",
+      "Cloud Security"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-073",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "The ___________ system reduces the risk of data loss and speeds up the recovery times when failures occur.",
+    "options": [
+      "Online recovery",
+      "Automated backup",
+      "Software recovery",
+      "Differential backup"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Automated backup",
+    "explanation": "Automated backups ensure data is regularly protected and can be restored quickly after failures.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Automated Backup",
+      "Data Recovery"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-074",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "In cloud computing, you need to measure the impact of IT performance on the business that, by definition, now includes the performance of the __________.",
+    "options": [
+      "Cloud provider",
+      "Cloud service",
+      "Cloud recovery",
+      "Cloudware"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Cloud provider",
+    "explanation": "The performance of cloud providers directly affects business operations and service delivery.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Cloud Provider",
+      "IT Performance"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-075",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which cloud security concept ensures only authorized users can access resources?",
+    "options": [
+      "Availability",
+      "Access Control",
+      "Elasticity",
+      "Virtualization"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Access Control",
+    "explanation": "Access control mechanisms restrict access based on user identity and permissions.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Access Control",
+      "Authorization"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-076",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which AWS service is primarily used for Identity and Access Management?",
+    "options": [
+      "IAM",
+      "EC2",
+      "S3",
+      "CloudFront"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "IAM",
+    "explanation": "AWS IAM manages users, groups, roles, and permissions within AWS environments.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "IAM",
+      "AWS",
+      "Access Management"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-077",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which compliance framework is commonly used for protecting healthcare data in the cloud?",
+    "options": [
+      "GDPR",
+      "HIPAA",
+      "PCI-DSS",
+      "ISO 27001"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "HIPAA",
+    "explanation": "HIPAA establishes security and privacy requirements for healthcare information.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "HIPAA",
+      "Compliance Standards",
+      "Healthcare Data"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-078",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which of these is a cloud security standard?",
+    "options": [
+      "ISO/IEC 27001",
+      "MS Word",
+      "Photoshop",
+      "UML"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "ISO/IEC 27001",
+    "explanation": "ISO/IEC 27001 is an internationally recognized information security management standard.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "ISO 27001",
+      "Cloud Security Standard"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-079",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "This is a software distribution model in which applications are hosted by a vendor or service provider and made available to customers over a network, typically the Internet.",
+    "options": [
+      "Platform as a Service (PaaS)",
+      "Infrastructure as a Service (IaaS)",
+      "Software as a Service (SaaS)",
+      "None of the above"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "Software as a Service (SaaS)",
+    "explanation": "SaaS delivers software applications over the internet without requiring local installation.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "SaaS",
+      "Cloud Service Models"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-080",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which statement best summarizes the shared responsibility model?",
+    "options": [
+      "Cloud provider is responsible for everything",
+      "Cloud provider manages infrastructure, customer manages data and apps",
+      "Customer is responsible for security only",
+      "Both share billing equally"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "Cloud provider manages infrastructure, customer manages data and apps",
+    "explanation": "Cloud providers secure the cloud infrastructure, while customers secure their applications and data.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Shared Responsibility Model",
+      "Cloud Security"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-081",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "What is private cloud?",
+    "options": [
+      "A standard cloud service offered via the Internet",
+      "A cloud architecture maintained within an enterprise data center",
+      "A cloud service inaccessible to anyone but the cultural elite",
+      "None"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "A cloud architecture maintained within an enterprise data center",
+    "explanation": "A private cloud is dedicated to a single organization and typically offers enhanced control and security.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Private Cloud",
+      "Cloud Architecture"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-082",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which option best summarizes why compliance frameworks (HIPAA, GDPR, PCI-DSS) are important in cloud?",
+    "options": [
+      "They reduce hardware costs",
+      "They ensure legal adherence, data protection, and privacy standards",
+      "They eliminate encryption needs",
+      "They replace SLA terms"
+    ],
+    "answerKey": "B",
+    "correctAnswer": "They ensure legal adherence, data protection, and privacy standards",
+    "explanation": "Compliance frameworks help organizations meet legal and regulatory obligations for sensitive data.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "HIPAA",
+      "GDPR",
+      "PCI-DSS",
+      "Compliance Standards"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-083",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "A healthcare provider must comply with HIPAA. Which cloud strategies should they prioritize?",
+    "options": [
+      "Sharing credentials across staff",
+      "Using free cloud services without contracts",
+      "Ignoring compliance frameworks",
+      "Encryption, strict access control, audit logging, secure backups"
+    ],
+    "answerKey": "D",
+    "correctAnswer": "Encryption, strict access control, audit logging, secure backups",
+    "explanation": "Healthcare organizations must protect patient information using multiple layers of security controls.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "HIPAA",
+      "Encryption",
+      "Audit Logging",
+      "Secure Backups"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-084",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "A company using multi-cloud faces security fragmentation. Which approach should they analyze?",
+    "options": [
+      "Centralized IAM, unified monitoring, consistent compliance policies",
+      "Isolated security policies for each provider without coordination",
+      "Avoiding encryption entirely",
+      "Ignoring audits"
+    ],
+    "answerKey": "A",
+    "correctAnswer": "Centralized IAM, unified monitoring, consistent compliance policies",
+    "explanation": "A centralized security strategy helps maintain visibility, governance, and compliance across cloud providers.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Multi-Cloud",
+      "Centralized IAM",
+      "Unified Monitoring",
+      "Compliance Policies"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  },
+  {
+    "id": "CSIT802-085",
+    "courseCode": "CSIT802",
+    "subject": "Cloud Computing",
+    "semester": "Semester III",
+    "module": "Module 5",
+    "batchNumber": "Batch 5",
+    "topic": "Cloud Security and Migration to Cloud",
+    "difficulty": "Intermediate",
+    "question": "Which one of the following is a false statement?",
+    "options": [
+      "A cloud is defined as the combination of the infrastructure of a data-center with the ability to provide hardware and software.",
+      "High touch applications are best done on-premises.",
+      "The Google App Engine follows IaaS.",
+      "None of the above"
+    ],
+    "answerKey": "C",
+    "correctAnswer": "The Google App Engine follows IaaS.",
+    "explanation": "Google App Engine is a Platform as a Service (PaaS) offering, not an Infrastructure as a Service (IaaS) platform.",
+    "tags": [
+      "Cloud Security and Migration to Cloud",
+      "Google App Engine",
+      "PaaS",
+      "IaaS"
+    ],
+    "topLevelCategory": "Cyber Security",
+    "courseTitle": "Cloud Infrastructure and Services",
+    "subjectArea": "Cloud Computing",
+    "moduleName": "Cloud Security and Migration to Cloud"
+  }
+]
